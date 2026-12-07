@@ -42,9 +42,11 @@
         "df": "allMeta",
         "fl": "*,score",
         "wt": "xml",
-        "sort": "score desc, mods.dateCreated desc"
+        "sort": "score desc, mods.dateCreated desc",
+        "owner": "*:*"
       },
       "appends": {
+        "fq": "state:published OR {!v=$owner}",
         "facet": "true",
         "facet.field": [
           "mods.genre"
