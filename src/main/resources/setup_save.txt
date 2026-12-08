@@ -12,3 +12,4 @@ update permission preview for id mods:state:intern with rulefile ${app.home}/con
 update permission view-derivate for id mods:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
 update permission read for id derivate:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
 update permission view for id derivate:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
+update permission read for id restapi:/search with rulefile ${app.home}/config/acl/grant-admin.xml described by administrators only
