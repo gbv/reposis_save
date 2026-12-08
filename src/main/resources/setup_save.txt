@@ -6,9 +6,9 @@ update classification from uri resource:classifications/mir_institutes.xml
 update classification from uri resource:classifications/rfc5646.xml
 update classification from uri resource:classifications/state.xml
 update classification from uri resource:classifications/typeOfResource.xml
-update permission read for id mods:state:intern with rulefile ${app.home}/config/acl/require-login.xml described by logged-in users
-update permission view for id mods:state:intern with rulefile ${app.home}/config/acl/require-login.xml described by logged-in users
-update permission preview for id mods:state:intern with rulefile ${app.home}/config/acl/require-login.xml described by logged-in users
-update permission view-derivate for id mods:state:intern with rulefile ${app.home}/config/acl/require-login.xml described by logged-in users
-update permission read for id derivate:state:intern with rulefile ${app.home}/config/acl/require-login.xml described by logged-in users
-update permission view for id derivate:state:intern with rulefile ${app.home}/config/acl/require-login.xml described by logged-in users
+update permission read for id mods:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
+update permission view for id mods:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
+update permission preview for id mods:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
+update permission view-derivate for id mods:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
+update permission read for id derivate:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
+update permission view for id derivate:state:intern with rulefile ${app.home}/config/acl/grant-editors.xml described by editor and administrator
