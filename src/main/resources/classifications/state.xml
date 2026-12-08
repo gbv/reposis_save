@@ -9,10 +9,12 @@
     <category ID="intern">
       <label xml:lang="de" text="intern" />
       <label xml:lang="en" text="internal" />
+      <label xml:lang="x-next" text="published" />
     </category>
     <category ID="published">
       <label xml:lang="de" text="veröffentlicht" />
       <label xml:lang="en" text="published" />
+      <label xml:lang="x-next" text="intern" />
     </category>
     <category ID="blocked">
       <label xml:lang="de" text="gesperrt" />
