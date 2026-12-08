@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="3.0"
+  xmlns:mcracl="http://www.mycore.de/xslt/acl"
   xmlns:mcrclassification="http://www.mycore.de/xslt/classification"
   xmlns:mcrmods="http://www.mycore.de/xslt/mods"
   xmlns:mods="http://www.loc.gov/mods/v3"
@@ -13,8 +14,14 @@
   <xsl:output method="text" encoding="UTF-8" media-type="text/csv" />
 
   <xsl:template match="/">
+    <xsl:variable name="show-inventory-number" select="not(mcracl:is-current-user-guest-user())" />
     <xsl:text>&#xFEFF;</xsl:text>
-    <xsl:value-of select="string-join(('Objekttitel', 'Inventarnummer', 'Einrichtung', 'Link'), ';')" />
+    <xsl:value-of select="string-join((
+      'Objekttitel',
+      if ($show-inventory-number) then 'Inventarnummer' else (),
+      'Einrichtung',
+      'Link'
+    ), ';')" />
     <xsl:text>&#xA;</xsl:text>
     <xsl:for-each select="//mods:mods">
       <xsl:variable name="institution" select="(
@@ -26,7 +33,9 @@
       )[1]" />
       <xsl:variable name="values" as="xs:string*" select="(
         string((mods:titleInfo[not(@type)]/mods:title, mods:titleInfo/mods:title)[1]),
-        string-join(mods:location/mods:shelfLocator ! normalize-space(), ', '),
+        if ($show-inventory-number)
+        then string-join(mods:location/mods:shelfLocator ! normalize-space(), ', ')
+        else (),
         if (exists($institution)) then mcrclassification:current-label-text($institution) else '',
         if (@ID) then concat($WebApplicationBaseURL, 'receive/', @ID) else ''
       )" />
