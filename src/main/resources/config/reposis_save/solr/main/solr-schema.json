@@ -57,5 +57,13 @@
       "name": "mods.datingEnd",
       "type": "pint"
     }
+  },
+  {
+    "add-field": {
+      "name": "save.restricted.allMeta",
+      "type": "text_general",
+      "multiValued": true,
+      "stored": false
+    }
   }
 ]

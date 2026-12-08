@@ -28,7 +28,7 @@
         "facet.mincount": "1"
       },
       "invariants": {
-        "q": "_query_:\"{!edismax qf=$qf1 v=$condQuery}\" OR _query_:\"{!join from=returnId to=id}{!edismax qf=content v=$condQuery}\""
+        "q": "_query_:\"{!edismax qf=$qf1 v=$condQuery}\" OR _query_:\"{!join from=returnId to=id}{!edismax qf=content v=$condQuery}\" OR (_query_:\"{!edismax qf=save.restricted.allMeta v=$condQuery}\" AND _query_:\"{!v=$owner}\")"
       }
     }
   },
