@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="3.0"
   xmlns:mods="http://www.loc.gov/mods/v3"
+  xmlns:saverestricted="http://www.gbv.de/reposis/save/xslt/saverestricted"
   xmlns:xs="http://www.w3.org/2001/XMLSchema"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
   exclude-result-prefixes="#all">
 
   <xsl:import href="xslImport:solr-document:save/solr/indexing/fields.xsl"/>
+
+  <xsl:include href="resource:xslt/save/functions/saverestricted.xsl" />
 
   <xsl:template match="mycoreobject[contains(@ID,'_mods_')]">
     <xsl:apply-imports />
@@ -68,6 +71,14 @@
         <xsl:value-of select="max($dating-years)" />
       </field>
     </xsl:if>
+
+    <xsl:for-each select="
+      document(concat('mcrobject:', @ID, '?expanded=false'))//mods:*[saverestricted:is-restricted(.)]//text()[normalize-space()]
+    ">
+      <field name="save.restricted.allMeta">
+        <xsl:value-of select="normalize-space(.)" />
+      </field>
+    </xsl:for-each>
   </xsl:template>
 
 </xsl:stylesheet>
