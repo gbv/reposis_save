@@ -8,7 +8,33 @@
 // XX-Large devices (larger desktops)
 // No media query since the xxl breakpoint has no upper bound on its width
 
+  .flatmir-footer {
+    background-color: transparent;
+    border-top: none;
+    .footer-menu {
+    }
+    .footer-mycore {
+      margin-bottom: 0;
+      background-color: transparent;
+    }
+    a {
+      color: $body-color;
+      &:hover {
+        color: $body-color;
+      }
+    }
+  }
 
+  .internal_links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  #powered_by {
+    background-color: rgb(98, 119, 132, 0.9);
+    border-top: none;
+  }
 
 // X-Large devices (large desktops, less than 1400px)
 @include media-breakpoint-down(xxl) {
