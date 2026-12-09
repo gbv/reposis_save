@@ -15,15 +15,6 @@
       <label xml:lang="de">Kontakt</label>
     </item>
   </menu>
-  <menu id="search">
-    <label xml:lang="de">Erweiterte Suche</label>
-    <item href="/content/search/complex_intern.xed" type="intern">
-      <label xml:lang="de">Erweiterte Suche</label>
-    </item>
-    <item href="/content/search/complex.xed" type="intern">
-      <label xml:lang="de">Erweiterte Suche</label>
-    </item>
-  </menu>
   <menu id="institutions">
     <label xml:lang="de">Einrichtungen</label>
     <item href="/content/browse/institutes.xml" type="intern">
@@ -66,10 +57,19 @@
       <label xml:lang="de">Oberharzer Bergwerksmuseum</label>
     </item>
   </menu>
+  <menu id="search">
+    <label xml:lang="de">Erweiterte Suche</label>
+    <item href="/content/search/complex_intern.xed" type="intern">
+      <label xml:lang="de">Erweiterte Suche</label>
+    </item>
+    <item href="/content/search/complex.xed" type="intern">
+      <label xml:lang="de">Erweiterte Suche</label>
+    </item>
+  </menu>
   <menu id="about">
-    <label xml:lang="de">Über das Projekt</label>
+    <label xml:lang="de">Über uns</label>
     <item href="/content/about.xml" type="intern">
-      <label xml:lang="de">Über das Projekt</label>
+      <label xml:lang="de">Über uns</label>
     </item>
   </menu>
   <menu id="user">
