@@ -34,7 +34,8 @@
       <xsl:for-each select="$licenses[. != ''][mcrclassification:is-category-id('mir_licenses', string(.))]">
         <xsl:variable name="category" select="mcrclassification:category('mir_licenses', string(.))" />
         <xsl:variable name="label" select="mcrclassification:current-label-text($category)" />
-        <p>
+        <xsl:variable name="is-last" select="position() = last()" />
+        <p class="{string-join(('text-start', 'mb-0'[$is-last]), ' ')}">
           <xsl:value-of select="concat(mcri18n:translate(@key), ' ')" />
           <xsl:choose>
             <xsl:when test="$category/url/@xlink:href">
