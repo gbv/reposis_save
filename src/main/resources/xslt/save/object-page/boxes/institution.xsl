@@ -29,17 +29,13 @@
       <xsl:variable name="page" select="
         if (doc-available(concat('webapp:', $page-path))) then doc(concat('webapp:', $page-path)) else ()
       " />
-      <xsl:variable name="summary" select="(
-        $page/MyCoReWebPage/section[@xml:lang = ($CurrentLang, 'all')]
-          //div[contains-token(@class, 'save-institution-summary')],
-        $page//div[contains-token(@class, 'save-institution-summary')]
-      )[1]" />
+      <xsl:variable name="summary" select="$page/MyCoReWebPage/section[@xml:lang = 'x-summary'][1]" />
       <div id="save-institution">
         <h4 class="h5">
           <xsl:value-of select="mcrclassification:current-label-text($institution)" />
         </h4>
         <xsl:choose>
-          <xsl:when test="normalize-space($summary) or exists($summary//img)">
+          <xsl:when test="normalize-space(translate($summary, '&#160;', '')) or exists($summary//img)">
             <div class="save-institution-summary">
               <xsl:apply-templates select="$summary/node()" mode="institution-summary">
                 <xsl:with-param name="page-url" select="concat($WebApplicationBaseURL, $page-path)" tunnel="yes" />

@@ -4,9 +4,9 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Oberharzer Bergwerksmuseum Clausthal-Zellerfeld</h1>
-        <div class="save-institution-summary">
-          <p>Hier folgen Informationen zur Einrichtung.</p>
-        </div>
+        <p>
+          ...
+        </p>
         <ul>
           <li>
             <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aoberharzer_bergwerksmuseum_clausthal_zellerfeld%22">Objekte der Einrichtung anzeigen</a>
@@ -17,5 +17,8 @@
         </ul>
       </div>
     </div>
+  </section>
+  <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">
+    <p>Hier folgen Informationen zur Einrichtung.</p>
   </section>
 </MyCoReWebPage>
