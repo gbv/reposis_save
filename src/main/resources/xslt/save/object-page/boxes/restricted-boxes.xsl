@@ -8,12 +8,13 @@
   <xsl:import href="xslImport:modsmeta:save/object-page/boxes/restricted-boxes.xsl" />
 
   <xsl:template match="/">
-    <xsl:variable name="is-admin" select="mcracl:is-current-user-in-role('admin')" />
-    <xsl:variable name="is-editor" select="$is-admin or mcracl:is-current-user-in-role('editor')" />
-    <xsl:variable name="hidden-boxes" select="(
-      if ($is-admin) then () else tokenize(string(mcrproperty:get('SAVE.ObjectPage.AdminOnlyBoxes')), ','),
+    <xsl:variable name="is-editor" select="
+      mcracl:is-current-user-in-role('admin') or mcracl:is-current-user-in-role('editor')
+    " />
+    <xsl:variable name="hidden-boxes" select="
       if ($is-editor) then () else tokenize(string(mcrproperty:get('SAVE.ObjectPage.EditorOnlyBoxes')), ',')
-    ) ! normalize-space()[. != '']" />
+        ! normalize-space()[. != '']
+    " />
     <xsl:choose>
       <xsl:when test="empty($hidden-boxes)">
         <xsl:apply-imports />
