@@ -49,11 +49,33 @@ function setupGenreObserver(values) {
   return observer;
 }
 
+function setupImagePager() {
+  const box = document.getElementById("save-image");
+  const pager = box?.querySelector(".save-image-pager");
+  if (!pager) {
+    return;
+  }
+  const images = JSON.parse(box.dataset.images);
+  const link = box.querySelector("a");
+  const image = box.querySelector("img");
+  const count = pager.querySelector(".save-image-count");
+  let index = 0;
+  const show = next => {
+    index = (next + images.length) % images.length;
+    image.src = images[index].src;
+    link.href = images[index].href;
+    count.textContent = `${index + 1} / ${images.length}`;
+  };
+  pager.querySelector(".save-image-previous").addEventListener("click", () => show(index - 1));
+  pager.querySelector(".save-image-next").addEventListener("click", () => show(index + 1));
+}
+
 function init() {
   const genresToRemove = ["series", "journal"];
   setupGenreObserver(genresToRemove);
   document.querySelector('form.searchfield_box')?.addEventListener('submit', ignoreEmptyFieldsOnSubmit);
   replaceMaskedEmails();
+  setupImagePager();
   removeGenreOptions(genresToRemove);
 }
 
