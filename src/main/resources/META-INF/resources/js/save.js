@@ -50,14 +50,14 @@ function setupGenreObserver(values) {
 }
 
 function setupImagePager() {
-  const box = document.getElementById("save-image");
-  const pager = box?.querySelector(".save-image-pager");
+  const gallery = document.querySelector(".save-image-gallery");
+  const pager = gallery?.querySelector(".save-image-pager");
   if (!pager) {
     return;
   }
-  const images = JSON.parse(box.dataset.images);
-  const link = box.querySelector("a");
-  const image = box.querySelector("img");
+  const images = JSON.parse(gallery.dataset.images);
+  const link = gallery.querySelector("a");
+  const image = gallery.querySelector("img");
   const count = pager.querySelector(".save-image-count");
   let index = 0;
   const show = next => {

@@ -42,36 +42,38 @@
       <xsl:variable name="title" select="
         string((mycoreobject/metadata/def.modsContainer/modsContainer/mods:mods/mods:titleInfo/mods:title)[1])
       " />
-      <div
-        id="save-image"
-        data-images="{serialize(array { $images }, map { 'method': 'json' })}">
-        <a
-          href="{$images[1]?href}"
-          title="{mcri18n:translate('save.objectPage.image.openViewer')}">
-          <img
-            src="{$images[1]?src}"
-            alt="{$title}"
-            class="img-fluid d-block mx-auto" />
-        </a>
-        <xsl:if test="count($images) gt 1">
-          <div class="save-image-pager d-flex justify-content-between align-items-center mt-2">
-            <button
-              type="button"
-              class="btn btn-sm btn-outline-secondary save-image-previous"
-              aria-label="{mcri18n:translate('save.objectPage.image.previous')}">
-              <xsl:text>&lt;</xsl:text>
-            </button>
-            <span class="save-image-count" aria-live="polite">
-              <xsl:value-of select="concat('1 / ', count($images))" />
-            </span>
-            <button
-              type="button"
-              class="btn btn-sm btn-outline-secondary save-image-next"
-              aria-label="{mcri18n:translate('save.objectPage.image.next')}">
-              <xsl:text>&gt;</xsl:text>
-            </button>
-          </div>
-        </xsl:if>
+      <div id="save-image">
+        <div
+          class="save-image-gallery"
+          data-images="{serialize(array { $images }, map { 'method': 'json' })}">
+          <a
+            href="{$images[1]?href}"
+            title="{mcri18n:translate('save.objectPage.image.openViewer')}">
+            <img
+              src="{$images[1]?src}"
+              alt="{$title}"
+              class="img-fluid d-block mx-auto" />
+          </a>
+          <xsl:if test="count($images) gt 1">
+            <div class="save-image-pager d-flex justify-content-between align-items-center mt-2">
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-secondary save-image-previous"
+                aria-label="{mcri18n:translate('save.objectPage.image.previous')}">
+                <xsl:text>&lt;</xsl:text>
+              </button>
+              <span class="save-image-count" aria-live="polite">
+                <xsl:value-of select="concat('1 / ', count($images))" />
+              </span>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-secondary save-image-next"
+                aria-label="{mcri18n:translate('save.objectPage.image.next')}">
+                <xsl:text>&gt;</xsl:text>
+              </button>
+            </div>
+          </xsl:if>
+        </div>
       </div>
     </xsl:if>
     <xsl:apply-imports />
