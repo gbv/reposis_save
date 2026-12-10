@@ -29,6 +29,7 @@
       <xsl:variable name="page" select="
         if (doc-available(concat('webapp:', $page-path))) then doc(concat('webapp:', $page-path)) else ()
       " />
+      <xsl:variable name="isil" select="normalize-space($institution/label[@xml:lang = 'x-isil']/@text)" />
       <xsl:variable name="summary" select="$page/MyCoReWebPage/section[@xml:lang = 'x-summary'][1]" />
       <div id="save-institution">
         <h4 class="h5">
@@ -59,6 +60,13 @@
               <xsl:value-of select="mcri18n:translate('save.objectPage.institution.objects')" />
             </a>
           </li>
+          <xsl:if test="$isil">
+            <li>
+              <a href="https://kulturerbe.niedersachsen.de/kultureinrichtung/isil_{encode-for-uri($isil)}/">
+                <xsl:value-of select="mcri18n:translate('save.objectPage.institution.kulturerbe')" />
+              </a>
+            </li>
+          </xsl:if>
           <xsl:if test="$institution/url/@xlink:href">
             <li>
               <a href="{$institution/url/@xlink:href}">
