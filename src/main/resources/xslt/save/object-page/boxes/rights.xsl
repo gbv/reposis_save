@@ -35,10 +35,7 @@
         <xsl:variable name="category" select="mcrclassification:category('mir_licenses', string(.))" />
         <xsl:variable name="label" select="mcrclassification:current-label-text($category)" />
         <p>
-          <strong>
-            <xsl:value-of select="mcri18n:translate(@key)" />
-          </strong>
-          <xsl:text> </xsl:text>
+          <xsl:value-of select="concat(mcri18n:translate(@key), ' ')" />
           <xsl:choose>
             <xsl:when test="$category/url/@xlink:href">
               <a href="{$category/url/@xlink:href}">
