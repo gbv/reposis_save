@@ -36,7 +36,8 @@
         return let $path := string-join(tokenize($file, '/') ! encode-for-uri(.), '/')
         return map {
           'src': concat($WebApplicationBaseURL, 'servlets/MCRTileCombineServlet/MIN/', $derivate-id, $path),
-          'href': concat($WebApplicationBaseURL, 'rsc/viewer/', $derivate-id, $path)
+          'href': concat($WebApplicationBaseURL, 'rsc/viewer/', $derivate-id, $path),
+          'download': concat($WebApplicationBaseURL, 'servlets/MCRFileNodeServlet/', $derivate-id, $path)
         }
       " />
       <xsl:variable name="title" select="
@@ -46,14 +47,23 @@
         <div
           class="save-image-gallery"
           data-images="{serialize(array { $images }, map { 'method': 'json' })}">
-          <a
-            href="{$images[1]?href}"
-            title="{mcri18n:translate('save.objectPage.image.openViewer')}">
-            <img
-              src="{$images[1]?src}"
-              alt="{$title}"
-              class="img-fluid d-block mx-auto" />
-          </a>
+          <div class="text-center">
+            <a
+              href="{$images[1]?href}"
+              title="{mcri18n:translate('save.objectPage.image.openViewer')}"
+              class="save-image-viewer d-inline-block position-relative"
+              style="cursor: zoom-in">
+              <img
+                src="{$images[1]?src}"
+                alt="{$title}"
+                class="img-fluid d-block" />
+              <span
+                class="badge bg-dark bg-opacity-75 position-absolute bottom-0 end-0 m-2"
+                aria-hidden="true">
+                <i class="fas fa-search-plus" />
+              </span>
+            </a>
+          </div>
           <xsl:if test="count($images) gt 1">
             <div class="save-image-pager d-flex justify-content-between align-items-center mt-2">
               <button
@@ -73,6 +83,13 @@
               </button>
             </div>
           </xsl:if>
+          <a
+            href="{$images[1]?download}"
+            class="save-image-download d-block mt-2"
+            download="">
+            <i class="fas fa-download me-1" aria-hidden="true" />
+            <xsl:value-of select="mcri18n:translate('save.objectPage.image.download')" />
+          </a>
         </div>
       </div>
     </xsl:if>

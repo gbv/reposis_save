@@ -56,7 +56,8 @@ function setupImagePager() {
     return;
   }
   const images = JSON.parse(gallery.dataset.images);
-  const link = gallery.querySelector("a");
+  const link = gallery.querySelector(".save-image-viewer");
+  const download = gallery.querySelector(".save-image-download");
   const image = gallery.querySelector("img");
   const count = pager.querySelector(".save-image-count");
   let index = 0;
@@ -64,6 +65,7 @@ function setupImagePager() {
     index = (next + images.length) % images.length;
     image.src = images[index].src;
     link.href = images[index].href;
+    download.href = images[index].download;
     count.textContent = `${index + 1} / ${images.length}`;
   };
   pager.querySelector(".save-image-previous").addEventListener("click", () => show(index - 1));
