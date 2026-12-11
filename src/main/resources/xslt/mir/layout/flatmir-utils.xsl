@@ -3,6 +3,7 @@
   xmlns:mcri18n="http://www.mycore.de/xslt/i18n"
   xmlns:mcrversion="http://www.mycore.de/xslt/mcrversion"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+  xmlns:mcracl="http://www.mycore.de/xslt/acl"
   exclude-result-prefixes="#all">
 
   <xsl:import href="resource:xslt/mir/layout/common.xsl" />
@@ -27,68 +28,23 @@
         </a>
       </div>
 
-      <div class="header__menu mir-main-nav">
-        <nav class="navbar navbar-expand-xl navbar-light bg-white">
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target=".mir-main-nav__entries--mobile"
-            aria-controls="mir-main-nav__entries--mobile"
-            aria-expanded="false"
-            aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div
-            class="collapse navbar-collapse mir-main-nav__entries justify-content-between">
-            <ul class="navbar-nav ms-auto me-auto mt-2 mt-lg-0">
-              <xsl:call-template name="mir.generate_single_menu_entry">
-                <xsl:with-param name="menuID" select="'main'"/>
-              </xsl:call-template>
-              <xsl:for-each select="$loaded_navigation_xml/menu">
-                <xsl:choose>
-                  <xsl:when test="@id='main'"/>
-                  <xsl:when test="@id='brand'"/>
-                  <xsl:when test="@id='below'"/>
-                  <xsl:when test="@id='user'"/>
-                  <xsl:when test="@id='about'"/>
-                  <xsl:otherwise>
-                    <xsl:apply-templates select="."/>
-                  </xsl:otherwise>
-                </xsl:choose>
-              </xsl:for-each>
-              <xsl:call-template name="mir.generate_single_menu_entry">
-                <xsl:with-param name="menuID" select="'about'"/>
-              </xsl:call-template>
-              <xsl:call-template name="mir.basketMenu" />
-            </ul>
-          </div>
+      <div class="header__login">
+        <nav class="navbar navbar-light navbar-expand">
+          <ul class="navbar-nav" title="{mcri18n:translate('save.login')}">
+            <xsl:call-template name="mir.loginMenu" />
+          </ul>
         </nav>
       </div>
-
+      <!--
       <div class="header__box">
         <div class="header__options">
-          <div class="header__login">
-            <nav class="navbar navbar-light navbar-expand">
-              <ul class="navbar-nav" title="{mcri18n:translate('save.login')}">
-                <xsl:call-template name="mir.loginMenu" />
-              </ul>
-            </nav>
-          </div>
-          <div class="header__lang mir-prop-nav">
-            <nav class="navbar navbar-light navbar-expand">
-              <ul class="navbar-nav">
-                <xsl:call-template name="mir.languageMenu" />
-              </ul>
-            </nav>
-          </div>
-        </div>
+
         <div class="header__search">
           <form
             action="{$WebApplicationBaseURL}servlets/solr/find"
             class="searchfield_box d-flex"
             role="search">
-            <!-- Check if 'initialCondQuery' exists and extract its value if it does -->
+            <!- Check if 'initialCondQuery' exists and extract its value if it does ->
             <xsl:variable name="initialCondQuery" select="/response/lst[@name='responseHeader']/lst[@name='params']/str[@name='initialCondQuery']" />
 
             <input
@@ -124,7 +80,69 @@
             </button>
           </form>
         </div>
+
+          <div class="header__lang mir-prop-nav">
+            <nav class="navbar navbar-light navbar-expand">
+              <ul class="navbar-nav">
+                <xsl:call-template name="mir.languageMenu" />
+              </ul>
+            </nav>
+          </div>
+
+        </div>
+          -->
+
+      <div class="header__menu mir-main-nav">
+        <nav class="navbar navbar-expand-xl navbar-light bg-white">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target=".mir-main-nav__entries--mobile"
+            aria-controls="mir-main-nav__entries--mobile"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse mir-main-nav__entries justify-content-between">
+            <ul class="navbar-nav ms-auto me-auto mt-2 mt-lg-0">
+              <xsl:call-template name="mir.generate_single_menu_entry">
+                <xsl:with-param name="menuID" select="'main'"/>
+              </xsl:call-template>
+              <xsl:for-each select="$loaded_navigation_xml/menu">
+                <xsl:choose>
+                  <xsl:when test="@id='main'"/>
+                  <xsl:when test="@id='brand'"/>
+                  <xsl:when test="@id='below'"/>
+                  <xsl:when test="@id='user'"/>
+                  <xsl:when test="@id='about'"/>
+                  <xsl:otherwise>
+                    <xsl:apply-templates select="."/>
+                  </xsl:otherwise>
+                </xsl:choose>
+              </xsl:for-each>
+              <xsl:call-template name="mir.generate_single_menu_entry">
+                <xsl:with-param name="menuID" select="'about'"/>
+              </xsl:call-template>
+            </ul>
+          </div>
+        </nav>
       </div>
+
+      <div class="header__menu header__menu--sub mir-sub-nav">
+        <nav class="navbar navbar-light bg-white navbar-expand">
+          <ul class="navbar-nav">
+            <xsl:call-template name="mir.basketMenu" />
+            <li class="nav-item">
+              <a class="nav-link" href="{$WebApplicationBaseURL}">
+                <i class="fas fa-search"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
     </div>
 
     <div class="collapse mir-main-nav__entries--mobile">
@@ -156,7 +174,6 @@
             </xsl:otherwise>
           </xsl:choose>
         </xsl:for-each>
-        <xsl:call-template name="mir.basketMenu" />
       </ul>
     </div>
   </xsl:template>
@@ -191,7 +208,7 @@
   </xsl:template>
 
   <xsl:template name="mir.powered_by">
-    <div class="container footer-mycore">
+    <div class="footer-mycore">
       <xsl:variable name="version" select="concat('MyCoRe ', mcrversion:complete-version())" />
       <div id="powered_by">
         <a href="https://www.mycore.de">

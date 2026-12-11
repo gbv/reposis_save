@@ -16,9 +16,9 @@
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    justify-content: space-between;
     padding-top: 0rem;
     padding-bottom: 3rem;
+    position: relative;
     &__logo {
       align-self: end;
       padding-top: 1rem;
@@ -46,10 +46,9 @@
     &__menu {
       align-self: end;
       padding-bottom: .5rem;
-      flex-grow: 1;
     }
     &__box {
-      align-self: end;
+      flex-grow: 1;
     }
     &__search {
       align-self: end;
@@ -85,8 +84,19 @@
       }
     }
     &__login {
+      position: absolute;
+      top: 1rem;
+      right: calc(var(--bs-gutter-x) * 0.5);
       nav {
         justify-content: end;
+      }
+    }
+    .mir-main-nav {
+      flex-grow: 1;
+    }
+    .mir-sub-nav {
+      .navbar-nav {
+        flex-direction: row;
       }
     }
   }
@@ -99,6 +109,27 @@
 // Large devices (desktops, less than 1200px)
 @include media-breakpoint-down(xl) {
   // lg and lower
+    .header {
+      &__menu {
+        order: 4;
+        &--sub {
+          order: 3;
+        }
+      }
+      .mir-main-nav {
+        flex-grow: 0;
+      }
+      .mir-sub-nav {
+        flex-grow: 1;
+        padding-right: 1rem;
+        .navbar {
+          justify-content: flex-end;
+        }
+      }
+      .header__login {
+        right: 5px;
+      }
+    }
 }
 
 // Medium devices (tablets, less than 992px)
@@ -109,42 +140,6 @@
 // Small devices (landscape phones, less than 768px)
 @include media-breakpoint-down(md) {
   // sm and lower
-  .header {
-    flex-wrap: wrap;
-    &__logo {
-      order: 1;
-      flex: 0 0 70%;
-    }
-    &__menu {
-      order: 2;
-      flex: 0 0 auto;
-      .navbar {
-        justify-content: end;
-      }
-    }
-    &__box {
-      order: 3;
-      display: flex;
-      justify-content: space-between;
-      flex-basis: 100%;
-    }
-    &__search {
-      order: 1;
-    }
-    &__options {
-      order: 2;
-    }
-    &__login {
-    }
-    &__lang {
-    }
-    .mir-main-nav {
-      &__entries {
-        order: 4;
-        flex-basis: 100%;
-      }
-    }
-  }
 }
 
 // X-Small devices (portrait phones, less than 576px)
@@ -152,21 +147,13 @@
   // xs
   .header {
     &__logo {
-      img {
-        width: 200px;
+      display: none;
+    }
+    &__project {
+      height: 108px;
+      a {
+        font-size: 40px;
       }
     }
-    &__box {
-      flex-wrap: wrap;
-    }
-    &__search {
-      margin-top: 1rem;
-      flex-basis: 100%;
-    }
-    &__options {
-      align-self: flex-end;
-      flex-basis: 100%;
-    }
   }
-
 }
