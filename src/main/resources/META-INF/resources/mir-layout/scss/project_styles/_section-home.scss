@@ -76,9 +76,26 @@
 // Small devices (landscape phones, less than 768px)
 @include media-breakpoint-down(md) {
   // sm and lower
+  .mir-start_page {
+    .intro-headline {
+      height: 300px;
+    }
+  }
 }
 
 // X-Small devices (portrait phones, less than 576px)
 @include media-breakpoint-down(sm) {
   // xs
+  .mir-start_page {
+    .header__project {
+      display: flex;
+    }
+    .intro-headline {
+      margin-top: 2rem;
+      height: auto;
+      &__title {
+        display: none;
+      }
+    }
+  }
 }

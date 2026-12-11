@@ -35,62 +35,6 @@
           </ul>
         </nav>
       </div>
-      <!--
-      <div class="header__box">
-        <div class="header__options">
-
-        <div class="header__search">
-          <form
-            action="{$WebApplicationBaseURL}servlets/solr/find"
-            class="searchfield_box d-flex"
-            role="search">
-            <!- Check if 'initialCondQuery' exists and extract its value if it does ->
-            <xsl:variable name="initialCondQuery" select="/response/lst[@name='responseHeader']/lst[@name='params']/str[@name='initialCondQuery']" />
-
-            <input
-              name="condQuery"
-              placeholder="{mcri18n:translate('mir.navsearch.placeholder')}"
-              class="form-control search-query"
-              id="searchInput"
-              type="text"
-              aria-label="Search" />
-
-            <input type="hidden" id="initialCondQueryMirFlatmirLayout" name="initialCondQuery">
-              <xsl:attribute name="value">
-                <xsl:choose>
-                  <xsl:when test="$initialCondQuery">
-                    <xsl:value-of select="$initialCondQuery"/>
-                  </xsl:when>
-                  <xsl:otherwise>
-                    <xsl:value-of select="'*'"/>
-                  </xsl:otherwise>
-                </xsl:choose>
-              </xsl:attribute>
-            </input>
-            <xsl:choose>
-              <xsl:when test="contains($isSearchAllowedForCurrentUser, 'true')">
-                <input name="owner" type="hidden" value="createdby:*" />
-              </xsl:when>
-               <xsl:when test="not(mcracl:is-current-user-guest-user())">
-                <input name="owner" type="hidden" value="createdby:{$CurrentUser}" />
-              </xsl:when>
-            </xsl:choose>
-            <button type="submit" class="btn">
-              <i class="fas fa-search"></i>
-            </button>
-          </form>
-        </div>
-
-          <div class="header__lang mir-prop-nav">
-            <nav class="navbar navbar-light navbar-expand">
-              <ul class="navbar-nav">
-                <xsl:call-template name="mir.languageMenu" />
-              </ul>
-            </nav>
-          </div>
-
-        </div>
-          -->
 
       <div class="header__menu mir-main-nav">
         <nav class="navbar navbar-expand-xl navbar-light bg-white">
@@ -134,13 +78,60 @@
         <nav class="navbar navbar-light bg-white navbar-expand">
           <ul class="navbar-nav">
             <xsl:call-template name="mir.basketMenu" />
-            <li class="nav-item">
-              <a class="nav-link" href="{$WebApplicationBaseURL}">
-                <i class="fas fa-search"></i>
-              </a>
-            </li>
           </ul>
         </nav>
+        <div class="search-button search-toggler js-search-toggler">
+          <i class="fas fa-search search-button__icon"></i>
+          <i class="fa-regular fa-circle-xmark search-button__close"></i>
+        </div>
+      </div>
+
+      <div class="search-bar">
+        <div class="container p-0">
+          <div class="search-bar__form">
+            <form
+              action="{$WebApplicationBaseURL}servlets/solr/find"
+              class=""
+              role="search">
+
+              <xsl:variable name="initialCondQuery" select="/response/lst[@name='responseHeader']/lst[@name='params']/str[@name='initialCondQuery']" />
+
+              <div class="js-searchbar search-bar__input">
+                <input
+                  id="searchbar"
+                  name="condQuery"
+                  placeholder="{mcri18n:translate('mir.navsearch.placeholder')}"
+                  class="form-control search-query"
+                  type="text"
+                  aria-label="Search" />
+
+                <input type="hidden" id="initialCondQueryMirFlatmirLayout" name="initialCondQuery">
+                  <xsl:attribute name="value">
+                    <xsl:choose>
+                      <xsl:when test="$initialCondQuery">
+                        <xsl:value-of select="$initialCondQuery"/>
+                      </xsl:when>
+                      <xsl:otherwise>
+                        <xsl:value-of select="'*'"/>
+                      </xsl:otherwise>
+                    </xsl:choose>
+                  </xsl:attribute>
+                </input>
+                <xsl:choose>
+                  <xsl:when test="contains($isSearchAllowedForCurrentUser, 'true')">
+                    <input name="owner" type="hidden" value="createdby:*" />
+                  </xsl:when>
+                   <xsl:when test="not(mcracl:is-current-user-guest-user())">
+                    <input name="owner" type="hidden" value="createdby:{$CurrentUser}" />
+                  </xsl:when>
+                </xsl:choose>
+                <button type="submit" class="btn text-white">
+                  <i class="fas fa-search search-button__icon"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
       </div>
 
     </div>
@@ -158,11 +149,9 @@
       </button>
 
       <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link" href="{concat($WebApplicationBaseURL,substring($loaded_navigation_xml/@hrefStartingPage,2))}">
-            <i class="fas fa-house"/>
-          </a>
-        </li>
+        <xsl:call-template name="mir.generate_single_menu_entry">
+          <xsl:with-param name="menuID" select="'main'"/>
+        </xsl:call-template>
         <xsl:for-each select="$loaded_navigation_xml/menu">
           <xsl:choose>
             <xsl:when test="@id='main'"/>
