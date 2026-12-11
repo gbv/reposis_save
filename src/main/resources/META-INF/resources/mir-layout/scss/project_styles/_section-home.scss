@@ -8,7 +8,55 @@
 // XX-Large devices (larger desktops)
 // No media query since the xxl breakpoint has no upper bound on its width
 
+  .mir-start_page {
+    .intro-tiles {
+      height: 320px;
+      flex-shrink: 0;
+      background-image: url("../../../../images/header_dummy.jpg");
+      background-repeat: repeat-x;
+      background-color: #627784;
+      background-size: auto 100%;
+      background-position: center top;
+    }
 
+    .intro-headline {
+      display: flex;
+      margin-top: -160px;
+      height: 250px;
+      flex-shrink: 0;
+      &__title {
+        flex-basis: 158px;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+
+        background-color: rgb(98, 119, 132, 0.9);
+        text-align: center;
+      }
+      &__slogan {
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        padding-left: 16px;
+      }
+      h1 {
+        text-box-trim: trim-end;
+        text-box-edge: alphabetic;
+        color: white;
+        font-size: 50px;
+        font-weight: 700;
+        margin-bottom: 0;
+      }
+      h2 {
+        font-size: 37px;
+        margin-bottom: 0;
+      }
+    }
+
+    .header__project {
+      display: none;
+    }
+  }
 
 // X-Large devices (large desktops, less than 1400px)
 @include media-breakpoint-down(xxl) {
@@ -28,9 +76,26 @@
 // Small devices (landscape phones, less than 768px)
 @include media-breakpoint-down(md) {
   // sm and lower
+  .mir-start_page {
+    .intro-headline {
+      height: 300px;
+    }
+  }
 }
 
 // X-Small devices (portrait phones, less than 576px)
 @include media-breakpoint-down(sm) {
   // xs
+  .mir-start_page {
+    .header__project {
+      display: flex;
+    }
+    .intro-headline {
+      margin-top: 2rem;
+      height: auto;
+      &__title {
+        display: none;
+      }
+    }
+  }
 }

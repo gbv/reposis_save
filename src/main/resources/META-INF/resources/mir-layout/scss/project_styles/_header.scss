@@ -8,7 +8,150 @@
 // XX-Large devices (larger desktops)
 // No media query since the xxl breakpoint has no upper bound on its width
 
+  header {
+    background-color: white;
+  }
+  .header {
+    color: black;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-top: 0rem;
+    padding-bottom: 3rem;
+    position: relative;
+    &__logo {
+      align-self: end;
+      padding-top: 1rem;
+      padding-bottom: 0;
+    }
+    &__project {
+      background-color: $saveBlue;
+      display: flex;
+      flex-direction: column;
+      justify-content: end;
+      text-align: center;
+      flex-shrink: 0;
+      flex-grow: 0;
+      a {
+        display: block;
+        color: white;
+        font-size: 50px;
+        font-weight: 700;
+        text-box-trim: trim-end;
+        text-box-edge: alphabetic;
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+    }
+    &__menu {
+      align-self: end;
+      padding-bottom: .5rem;
+      &--sub {
+        display: flex;
+        justify-content: end;
+      }
+    }
+    &__box {
+      flex-grow: 1;
+    }
+    &__search {
+      align-self: end;
+      padding-bottom: .5rem;
+      .form-control {
+        padding: 0 1.25rem;
+        border-radius: 20px;
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+        border-color: $saveBlue;
+      }
+      .btn {
+        color: white;
+        background-color: $saveBlue;
+        border-radius: 20px;
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+        &:hover {
+          color: white;
+          background-color: $saveBlue;
+        }
+      }
+    }
+    &__options {
+      display: flex;
+      justify-content: flex-end;
+      padding-top: .5rem;
+      padding-bottom: .5rem;
+    }
+    &__lang {
+      nav {
+        justify-content: end;
+      }
+    }
+    &__login {
+      position: absolute;
+      top: 1rem;
+      right: calc(var(--bs-gutter-x) * 0.5);
+      nav {
+        justify-content: end;
+      }
+    }
+    .mir-main-nav {
+      flex-grow: 1;
+    }
+    .mir-sub-nav {
+      .navbar-nav {
+        flex-direction: row;
+      }
+    }
+  }
 
+  .search-toggler {
+    padding: .5rem 1rem;
+    cursor: pointer;
+    border: 2px solid transparent;
+    .search-button {
+      &__icon {
+        display: block;
+      }
+      &__close {
+        display: none;
+      }
+    }
+    &.opened {
+      .search-button {
+        &__icon {
+          display: none;
+        }
+        &__close {
+          display: block;
+        }
+      }
+    }
+  }
+
+  .search-bar {
+    display: none;
+    position: absolute;
+    bottom: -3rem;
+    left: 0;
+    width: 100%;
+    &__form {
+      background-color: $saveBlueTrans;
+      padding: 1rem;
+      min-width: 320px;
+    }
+    &__input {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      input {
+        flex: 1 1 auto;
+      }
+    }
+    &.open {
+      display: block;
+    }
+  }
 
 // X-Large devices (large desktops, less than 1400px)
 @include media-breakpoint-down(xxl) {
@@ -18,6 +161,27 @@
 // Large devices (desktops, less than 1200px)
 @include media-breakpoint-down(xl) {
   // lg and lower
+    .header {
+      &__menu {
+        order: 4;
+        &--sub {
+          order: 3;
+        }
+      }
+      .mir-main-nav {
+        flex-grow: 0;
+      }
+      .mir-sub-nav {
+        flex-grow: 1;
+        padding-right: 1rem;
+        .navbar {
+          justify-content: flex-end;
+        }
+      }
+      .header__login {
+        right: 5px;
+      }
+    }
 }
 
 // Medium devices (tablets, less than 992px)
@@ -33,4 +197,18 @@
 // X-Small devices (portrait phones, less than 576px)
 @include media-breakpoint-down(sm) {
   // xs
+  .header {
+    &__logo {
+      display: none;
+    }
+    &__project {
+      height: 108px;
+      a {
+        font-size: 40px;
+      }
+    }
+  }
+  .search-toggler {
+    padding: .5rem .5rem;
+  }
 }

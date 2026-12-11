@@ -57,6 +57,9 @@ local.properties
 # Eclipse Core
 .project
 
+# Visual Studio Code
+*.code-workspace
+
 # External tool builders
 .externalToolBuilders/
 

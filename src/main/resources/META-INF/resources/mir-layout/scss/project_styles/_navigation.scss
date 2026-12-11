@@ -8,7 +8,37 @@
 // XX-Large devices (larger desktops)
 // No media query since the xxl breakpoint has no upper bound on its width
 
-
+  .mir-main-nav__entries--mobile {
+    overflow:auto;
+    height: 90vh;
+    width: 90vw;
+    min-width: 240px;
+    position: absolute;
+    z-index: 1004;
+    top: 5vh;
+    left: 5vw;
+    padding: 5vh 5vw;
+    background-color: $saveBlueTrans;
+    border: 1px solid $saveBlue;
+    box-shadow: 0px 4px 3px rgba(0,0,0,0.1);
+    .navbar-nav .dropdown-menu.show {
+      position: static !important;
+      transform: none !important;
+      display: block !important;
+      overflow: hidden;
+    }
+    &-close {
+      position: absolute;
+      z-index: 1005;
+      top: 0;
+      right: 0;
+      color: white;
+      font-size: 2rem;
+      &:hover {
+        color: white;
+      }
+    }
+  }
 
 // X-Large devices (large desktops, less than 1400px)
 @include media-breakpoint-down(xxl) {
