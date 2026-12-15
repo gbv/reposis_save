@@ -13,9 +13,13 @@
 // --------------------------------------------------
 //  project settings
 // --------------------------------------------------
-$saveBlue: #718490;
-$saveBlueTrans:  rgb(98, 119, 132, 0.9);
+$saveBlue:        #718490;
+$saveBlueTrans:   rgb(98, 119, 132, 0.9);
+$saveGreyLight:   #F3F3F3;
+
 $web-font-path: "https://webfonts.gbv.de/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap";
+
+$project-indent: 175px;
 
 // --------------------------------------------------
 //  overwrite bootstrap
@@ -31,3 +35,9 @@ $navbar-padding-y: 0;
 $nav-link-padding-y: 0;
 $enable-shadows: true;
 $dropdown-link-color: $body-color;
+
+$border-radius:     0;
+$border-radius-sm:  0;
+$border-radius-lg:  0;
+$border-radius-xl:  0;
+$border-radius-xxl: 0;

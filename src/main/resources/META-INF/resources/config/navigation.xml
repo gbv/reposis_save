@@ -8,11 +8,18 @@
   </menu>
   <menu id="below" dir="/content/below">
     <label xml:lang="de">Footer-Menü</label>
+
+    <item href="/content/below/contact.xml" type="intern">
+      <label xml:lang="de">Kontakt</label>
+    </item>
     <item href="/content/below/imprint.xml" type="intern">
       <label xml:lang="de">Impressum</label>
     </item>
-    <item href="/content/below/contact.xml" type="intern">
-      <label xml:lang="de">Kontakt</label>
+    <item href="/content/below/accessibility.xml" type="intern">
+      <label xml:lang="de">Barrierefreiheit</label>
+    </item>
+    <item href="/content/below/rights.xml" type="intern">
+      <label xml:lang="de">Datenschutz</label>
     </item>
   </menu>
   <menu id="institutions">

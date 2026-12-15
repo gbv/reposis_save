@@ -2,7 +2,142 @@
 <!DOCTYPE MyCoReWebPage>
 <MyCoReWebPage>
   <section title="Willkommen bei MIR!" xml:lang="de">
+
     <div class="jumbotwo">
     </div>
+
+    <div class="project-intro">
+      <p>
+        Das Projekt SAVe zielt darauf ab, die kulturgeschichtlichen Schätze der Museen in Südniedersachsen zu erfassen, zu bewahren und virtuell zugänglich zu machen. Die Museen und Archive in Südniedersachsen verfügen über ein breites Spektrum an Objekten und Archivalien, von wertvollen Kunstwerken bis zu Alltagsgegenständen. Sie verfügen jedoch häufig nicht über die Ressourcen, die Objekte nach heutigen Standards zu dokumentieren und zu lagern.
+      </p>
+    </div>
+
+    <div class="mir-break-free">
+      <div class="container">
+        <div class="project-search">
+          <div class="search-bar__form">
+            <form
+              id="project-searchMainPage"
+              action="../servlets/solr/findPublic"
+              class="form-inline"
+              role="search">
+              <div class="input-group input-group-lg w-100">
+                <input
+                  id="project-searchInput"
+                  name="condQuery"
+                  placeholder="Suche in 160 Dokumenten"
+                  class="form-control search-query"
+                  type="text" />
+                <button type="submit" class="btn text-white">
+                  <i class="fas fa-search search-button__icon"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="project-infobox">
+
+          <h2>Das Virtuelle Schaudepot Südniedersachsen im Kulturerbeportal Niedersachsen</h2>
+          <div class="row">
+            <div class="col">
+              <p>Logo</p>
+            </div>
+            <div class="col">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="mir-break-free">
+      <div class="project-institutions">
+        <div class="container project-institutions__title">
+          <h2>Einrichtungen</h2>
+        </div>
+        <div class="project-institutions__tiles">
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Einrichtung</h3>
+            <p>
+              Bild
+            </p>
+          </div>
+        </div>
+        <p>
+
+        </p>
+      </div>
+    </div>
+
+    <script src="../js/jquery.number.js"></script>
+    <script>
+      $( document ).ready(function() {
+        $.ajax({
+          type: "GET",
+          url: "../api/v1/search?q=objectType:mods AND state:published&amp;rows=0&amp;wt=json&amp;json.wrf=?",
+          dataType: "jsonp",
+          success: function (data) {
+            $('#project-searchInput').attr('placeholder', 'Suche in ' + $.number(data.response.numFound,0, ',', '.') + ' Dokumenten');
+          },
+        });
+      });
+    </script>
+
   </section>
 </MyCoReWebPage>

@@ -174,7 +174,11 @@
       <div class="container">
         <div class="intro-headline">
           <div class="intro-headline__title">
-            <h1>SAVe</h1>
+            <h1>
+              <a
+                href="{concat($WebApplicationBaseURL,substring($loaded_navigation_xml/@hrefStartingPage,2))}"
+                class="text-decoration-none">SAVe</a>
+            </h1>
           </div>
           <div class="intro-headline__slogan">
             <h2>Sammlungen und Archive im Verbund erschließen</h2>
@@ -186,8 +190,10 @@
 
   <xsl:template name="mir.footer">
     <div class="container footer-menu">
+
       <div class="row">
-        <div class="col">
+        <div class="col project-copyright">© 2026</div>
+        <div class="col project-footer">
           <ul class="internal_links">
             <xsl:apply-templates select="$loaded_navigation_xml/menu[@id='below']/*" />
           </ul>

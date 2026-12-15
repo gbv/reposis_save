@@ -9,8 +9,14 @@
 // No media query since the xxl breakpoint has no upper bound on its width
 
   .flatmir-footer {
+    color: black;
     background-color: transparent;
     border-top: none;
+    .project-copyright {
+      position: absolute;
+      flex: 0 0 auto;
+      width: auto;
+    }
     .footer-menu {
     }
     .footer-mycore {
@@ -19,8 +25,13 @@
     }
     a {
       color: $body-color;
-      &:hover {
+      &:hover,
+      &:focus,
+      &:visited {
         color: $body-color;
+      }
+      &.active {
+        text-decoration: underline;
       }
     }
   }
@@ -54,9 +65,27 @@
 // Small devices (landscape phones, less than 768px)
 @include media-breakpoint-down(md) {
   // sm and lower
+  .flatmir-footer {
+    .project-copyright {
+      position: absolute;
+    }
+    .internal_links {
+      justify-content: flex-end;
+    }
+  }
 }
 
 // X-Small devices (portrait phones, less than 576px)
 @include media-breakpoint-down(sm) {
   // xs
+  .flatmir-footer {
+    .project-copyright {
+      position: relative;
+      order: 2;
+    }
+    .internal_links {
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+  }
 }

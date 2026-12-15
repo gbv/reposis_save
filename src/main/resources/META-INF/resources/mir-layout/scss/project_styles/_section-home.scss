@@ -9,14 +9,24 @@
 // No media query since the xxl breakpoint has no upper bound on its width
 
   .mir-start_page {
+
+    .header {
+      &__logo {
+        order: 1;
+      }
+      &__project {
+        order: 2;
+      }
+    }
+
     .intro-tiles {
       height: 320px;
       flex-shrink: 0;
-      background-image: url("../../../../images/header_dummy.jpg");
+      background-image: url("../../../../images/objektcollage.jpg");
       background-repeat: repeat-x;
       background-color: #627784;
       background-size: auto 100%;
-      background-position: center top;
+      background-position: calc(50% - 168px) top;
     }
 
     .intro-headline {
@@ -25,7 +35,8 @@
       height: 250px;
       flex-shrink: 0;
       &__title {
-        flex-basis: 158px;
+        flex-basis: 161px;
+        flex-shrink: 0;
         display: flex;
         flex-direction: column;
         justify-content: end;
@@ -46,6 +57,19 @@
         font-size: 50px;
         font-weight: 700;
         margin-bottom: 0;
+        height: 100%;
+        a {
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+          color: white;
+          &:hover,
+          &:focus,
+          &:active {
+            color: white;
+          }
+        }
       }
       h2 {
         font-size: 37px;
@@ -56,21 +80,62 @@
     .header__project {
       display: none;
     }
+
+    .project-intro {
+      padding-left: $project-indent;
+    }
+    .project-search {
+      padding-left: $project-indent;
+    }
+    .project-infobox {
+      padding-left: $project-indent;
+    }
+    .project-institutions {
+      &__title {
+        padding-left: $project-indent;
+      }
+      &__tiles {
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 75px;
+        column-gap: 25px;
+        justify-content: center;
+      }
+      &__tile {
+        width: 340px;
+        height: 230px;
+      }
+    }
   }
 
 // X-Large devices (large desktops, less than 1400px)
 @include media-breakpoint-down(xxl) {
   // add/overwrite styles for responsive level xl and lower
+  .mir-start_page {
+    .intro-tiles {
+      background-position: calc(50% - 78px) top;
+    }
+  }
 }
 
 // Large devices (desktops, less than 1200px)
 @include media-breakpoint-down(xl) {
   // lg and lower
+  .mir-start_page {
+    .intro-tiles {
+      background-position: calc(50% + 12px) top;
+    }
+  }
 }
 
 // Medium devices (tablets, less than 992px)
 @include media-breakpoint-down(lg) {
   // md and lower
+  .mir-start_page {
+    .intro-tiles {
+      background-position: calc(50% + 132px) top;
+    }
+  }
 }
 
 // Small devices (landscape phones, less than 768px)
@@ -78,7 +143,14 @@
   // sm and lower
   .mir-start_page {
     .intro-headline {
-      height: 300px;
+      height: auto;
+      flex-wrap: wrap;
+      &__title {
+        height: 204px;
+      }
+    }
+    .intro-tiles {
+      background-position: calc(50% + 222px) top;
     }
   }
 }
@@ -96,6 +168,9 @@
       &__title {
         display: none;
       }
+    }
+    .intro-tiles {
+      background-position: calc(50% + 213px) top;
     }
   }
 }
