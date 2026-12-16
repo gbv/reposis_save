@@ -72,6 +72,18 @@ function setupImagePager() {
   pager.querySelector(".save-image-next").addEventListener("click", () => show(index + 1));
 }
 
+function initSearchToggler() {
+  document.querySelectorAll('.js-search-toggler').forEach(toggler => {
+    toggler.addEventListener('click', () => {
+      const isOpen = document.querySelector('.search-bar').classList.toggle('open');
+      document.querySelector('.search-toggler').classList.toggle('opened', isOpen);
+      if (isOpen) {
+        document.querySelector('#searchbar').focus();
+      }
+    });
+  });
+}
+
 function init() {
   const genresToRemove = ["series", "journal"];
   setupGenreObserver(genresToRemove);
@@ -79,20 +91,7 @@ function init() {
   replaceMaskedEmails();
   setupImagePager();
   removeGenreOptions(genresToRemove);
+  initSearchToggler();
 }
 
 document.addEventListener("DOMContentLoaded", init);
-
-$(document).ready(function() {
-  // open search bar
-  $( ".js-search-toggler" ).click(function() {
-    if ( $( ".search-bar" ).hasClass('open') ) {
-      $( ".search-toggler" ).removeClass('opened');
-      $( ".search-bar" ).removeClass('open');
-    } else {
-      $( ".search-toggler" ).addClass('opened');
-      $( ".search-bar" ).addClass('open');
-      $( "#searchbar" ).focus();
-    }
-  });
-});

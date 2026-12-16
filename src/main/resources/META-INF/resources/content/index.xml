@@ -25,7 +25,7 @@
                 <input
                   id="project-searchInput"
                   name="condQuery"
-                  placeholder="Suche in 160 Dokumenten"
+                  placeholder="Suche in allen Dokumenten"
                   class="form-control search-query"
                   type="text" />
                 <button type="submit" class="btn text-white">
@@ -145,20 +145,6 @@
         </p>
       </div>
     </div>
-
-    <script src="../js/jquery.number.js"></script>
-    <script>
-      $( document ).ready(function() {
-        $.ajax({
-          type: "GET",
-          url: "../api/v1/search?q=objectType:mods AND state:published&amp;rows=0&amp;wt=json&amp;json.wrf=?",
-          dataType: "jsonp",
-          success: function (data) {
-            $('#project-searchInput').attr('placeholder', 'Suche in ' + $.number(data.response.numFound,0, ',', '.') + ' Dokumenten');
-          },
-        });
-      });
-    </script>
-
+    <script src="../js/index.js"></script>
   </section>
 </MyCoReWebPage>
