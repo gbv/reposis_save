@@ -45,7 +45,7 @@
           <h2>Das Virtuelle Schaudepot Südniedersachsen im Kulturerbeportal Niedersachsen</h2>
           <div class="row">
             <div class="col">
-              <p>Logo</p>
+              <img src="../images/logo-kulturerbe.png" />
             </div>
             <div class="col">
               <p>
@@ -65,58 +65,76 @@
         </div>
         <div class="project-institutions__tiles">
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Heimatmuseum Bevern</h3>
+            <a href="#">
+              <img src="../images/institutions/bevern.png" />
+            </a>
           </div>
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Gedenkstätte KZ Moringen</h3>
+            <a href="#">
+              <img src="../images/institutions/moringen.png" />
+            </a>
           </div>
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Heimatmuseum Duderstadt</h3>
+            <a href="#">
+              <img src="../images/institutions/duderstadt.png" />
+            </a>
           </div>
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Heimatmuseum Northeim</h3>
+            <a href="#">
+              <img src="../images/institutions/northeim.png" />
+            </a>
           </div>
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Städtisches Museum Seesen</h3>
+            <a href="#">
+              <img src="../images/institutions/seesen.png" />
+            </a>
           </div>
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Museum Uslar</h3>
+            <a href="#">
+              <img src="../images/institutions/uslar.png" />
+            </a>
           </div>
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Oberharzer Bergwerksmuseum Clausthal-Zellerfeld</h3>
+            <a href="#">
+              <img src="../images/institutions/clausthal.png" />
+            </a>
           </div>
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Städtisches Museum Hann.Münden</h3>
+            <a href="#">
+              <img src="../images/institutions/muenden.png" />
+            </a>
           </div>
           <div class="project-institutions__tile">
-            <h3>Einrichtung</h3>
-            <p>
-              Bild
-            </p>
+            <h3>Museum im Ritterhaus Osterode</h3>
+            <a href="#">
+              <img src="../images/institutions/osterode.png" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Wintersport- und Heimatmuseum Bad Sachsa</h3>
+            <a href="#">
+              <img src="../images/institutions/sachsa.png" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Historische Sammlung Groß Schneen</h3>
+            <a href="#">
+              <img src="../images/institutions/schneen.png" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Museum Schloss Fürstenberg</h3>
+            <a href="#">
+              <img src="../images/institutions/fuerstenberg.png" />
+            </a>
           </div>
         </div>
         <p>

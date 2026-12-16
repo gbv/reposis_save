@@ -85,16 +85,26 @@
       padding-left: $project-indent;
     }
     .project-search {
+      padding-top: 5rem;
+      padding-bottom: 12rem;
       padding-left: $project-indent;
     }
     .project-infobox {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
       padding-left: $project-indent;
+      h2 {
+        margin-bottom: 2rem;
+      }
     }
     .project-institutions {
+      padding-top: 3rem;
+      padding-bottom: 5rem;
       &__title {
         padding-left: $project-indent;
       }
       &__tiles {
+        padding-top: 4rem;
         display: flex;
         flex-wrap: wrap;
         row-gap: 75px;
@@ -102,8 +112,7 @@
         justify-content: center;
       }
       &__tile {
-        width: 340px;
-        height: 230px;
+
       }
     }
   }
@@ -134,6 +143,20 @@
   .mir-start_page {
     .intro-tiles {
       background-position: calc(50% + 132px) top;
+    }
+    .project-intro {
+      padding-left: 0;
+    }
+    .project-search {
+      padding-left: 0;
+    }
+    .project-infobox {
+      padding-left: 0;
+    }
+    .project-institutions {
+      &__title {
+        padding-left:0;
+      }
     }
   }
 }
