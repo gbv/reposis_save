@@ -5,6 +5,17 @@
       <div class="col-md-12" lang="de">
         <h2>Kontakt</h2>
         <contact-entry>
+          <name>Landschaftsverband Südniedersachsen e.V.</name>
+          <address>
+            <street>Berliner Straße 4</street>
+            <postal-code>37073</postal-code>
+            <city>Göttingen</city>
+          </address>
+          <phone>0551 63443264</phone>
+          <email>gst@landschaftsverband.org</email>
+          <website>https://landschaftsverband.org</website>
+        </contact-entry>
+        <contact-entry>
           <name>Oberharzer Bergwerksmuseum</name>
           <contact-person>Justus Teicke</contact-person>
           <contact-person>Axel Funke</contact-person>
@@ -146,17 +157,6 @@
           <phone>05381 48891</phone>
           <email>museum@seesen.de</email>
           <website>https://www.museum-seesen.de/Städtisches-Museum/</website>
-        </contact-entry>
-        <contact-entry>
-          <name>Landschaftsverband Südniedersachsen e.V.</name>
-          <address>
-            <street>Berliner Straße 4</street>
-            <postal-code>37073</postal-code>
-            <city>Göttingen</city>
-          </address>
-          <phone>0551 63443264</phone>
-          <email>gst@landschaftsverband.org</email>
-          <website>https://landschaftsverband.org</website>
         </contact-entry>
       </div>
     </div>
