@@ -1,17 +1,87 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE MyCoReWebPage>
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE MyCoReWebPage>
 <MyCoReWebPage>
   <section xml:lang="de" title="Impressum">
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Impressum</h1>
-        <p>
-          Die nachstehenden Informationen enthalten die gesetzlich vorgesehenen Pflichtangaben zur
-          Anbieterkennzeichnung, sowie wichtige rechtliche Hinweise zur Internetpräsenz der ...
+        <h2>Anbieter und Betreiber</h2>
+        <p>Anbieter und Betreiber dieser Internetpräsenz ist der<br /><br />
+          <strong>Landschaftsverband Südniedersachsen e. V.</strong><br />
+          Berliner Straße 4<br />
+          37073 Göttingen<br /><br />
+
+          Telefon: 0551 63443264<br/>
+          E-Mail: <span class="madress">gst [at] landschaftsverband.org</span><br />
+          Internet: <a href="https://landschaftsverband.org">https://landschaftsverband.org</a>
         </p>
-        <h2>Anbieter</h2>
+
+        <h2>Vertretung</h2>
         <p>
-          Anbieter dieser Internetpräsenz ist im Rechtssinne ...
+          Vertretungsberechtigt im Sinne des § 26 BGB ist der Geschäftsführende
+          Vorstand:
         </p>
+        <ul>
+          <li>Dr. Peter Götz von Olenhusen (Vorstandsvorsitzender)</li>
+          <li>Bürgermeisterin Dr. Sabine Michalek (Stellvertretende
+            Vorstandsvorsitzende)</li>
+          <li>Olaf Martin (Geschäftsführer)</li>
+        </ul>
+        <p>
+          Gemäß § 8 der Satzung können jeweils eine oder einer der beiden
+          Vorsitzenden gemeinsam mit dem Geschäftsführer oder beide Vorsitzenden
+          gemeinschaftlich den Verein vertreten.
+        </p>
+        <p>
+          Eingetragen in das Vereinsregister beim Amtsgericht Göttingen unter
+          der Nummer 130356.
+        </p>
+
+        <h2>Technischer Betrieb und Hosting</h2>
+        <p>
+          Die technische Bereitstellung und der Betrieb der Website erfolgen
+          durch:<br /><br />
+          <strong>Verbundzentrale des GBV (VZG)</strong><br />
+          Staats- und Universitätsbibliothek Göttingen<br />
+          Platz der Göttinger Sieben 1<br />
+          37073 Göttingen
+        </p>
+        <p>Die VZG ist technischer Dienstleister und Hoster der Website.</p>
+
+        <h2>Redaktionell verantwortlich</h2>
+        <p>
+          Inhaltlich verantwortlich für diese Internetpräsenz gemäß § 18 Abs. 2
+          Medienstaatsvertrag (MStV):<br /><br />
+          Olaf Martin<br />
+          Landschaftsverband Südniedersachsen e. V.<br />
+          Berliner Straße 4<br />
+          37073 Göttingen
+        </p>
+
+        <h2>Urheberrecht</h2>
+        <p>Die Inhalte dieser Website unterliegen dem deutschen Urheberrecht.
+          Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der
+          Verwertung außerhalb der Grenzen des Urheberrechts bedürfen der
+          schriftlichen Zustimmung des jeweiligen Rechteinhabers.</p>
+
+        <p>Inhalte Dritter sind als solche gekennzeichnet. Die Urheberrechte der
+          jeweiligen Rechteinhaber bleiben unberührt.</p>
+
+        <h2>Haftung für Inhalte</h2>
+
+        <p>Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt
+          erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der
+          Inhalte können wir jedoch keine Gewähr übernehmen.</p>
+
+        <h2>Haftung für Links</h2>
+
+        <p>Diese Website enthält gegebenenfalls Links zu externen Websites
+          Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können
+          wir für diese fremden Inhalte keine Gewähr übernehmen.</p>
+
+        <p>Für die Inhalte der verlinkten Seiten ist stets der jeweilige
+          Anbieter oder Betreiber verantwortlich. Bei Bekanntwerden von
+          Rechtsverletzungen werden wir derartige Links umgehend entfernen.</p>
       </div>
     </div>
   </section>
