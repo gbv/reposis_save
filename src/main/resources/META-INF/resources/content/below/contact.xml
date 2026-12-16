@@ -68,9 +68,9 @@
         <contact-entry>
           <name>Heimatmuseum Duderstadt</name>
           <contact-person>Sandra Kästner</contact-person>
-          <address>
-            <street>Bei der Oberkirche 3</street>
-          </address>
+          <!-- address>
+            <street>geschlossen</street>
+          </address -->
           <phone>05527 2539 / 05527-2144</phone>
           <email>s.kaestner@duderstadt.de</email>
           <website>https://www.duderstadt.de/portal/seiten/das-heimatmuseum-900000099-25420.html</website>
