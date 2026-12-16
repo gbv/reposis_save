@@ -39,7 +39,7 @@
   .internal_links {
     display: flex;
     justify-content: center;
-    gap: 1rem;
+    gap: 4rem;
   }
 
   #powered_by {
@@ -60,6 +60,12 @@
 // Medium devices (tablets, less than 992px)
 @include media-breakpoint-down(lg) {
   // md and lower
+  .flatmir-footer {
+    .internal_links {
+      gap: 2rem;
+      justify-content: flex-end;
+    }
+  }
 }
 
 // Small devices (landscape phones, less than 768px)
@@ -70,7 +76,7 @@
       position: absolute;
     }
     .internal_links {
-      justify-content: flex-end;
+      gap: 1rem;
     }
   }
 }
