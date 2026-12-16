@@ -2,60 +2,163 @@
 <!DOCTYPE MyCoReWebPage>
 <MyCoReWebPage>
   <section title="Willkommen bei MIR!" xml:lang="de">
+
     <div class="jumbotwo">
-      <div class="row">
-        <div class="col-12">
-          <h2>Mods Institutional Repository (MIR)</h2>
+    </div>
+
+    <div class="project-intro">
+      <p>
+        Das Projekt SAVe zielt darauf ab, die kulturgeschichtlichen Schätze der Museen in Südniedersachsen zu erfassen, zu bewahren und virtuell zugänglich zu machen. Die Museen und Archive in Südniedersachsen verfügen über ein breites Spektrum an Objekten und Archivalien, von wertvollen Kunstwerken bis zu Alltagsgegenständen. Sie verfügen jedoch häufig nicht über die Ressourcen, die Objekte nach heutigen Standards zu dokumentieren und zu lagern.
+      </p>
+    </div>
+
+    <div class="mir-break-free">
+      <div class="container">
+        <div class="project-search">
+          <div class="search-bar__form">
+            <form
+              id="project-searchMainPage"
+              action="../servlets/solr/find"
+              class="form-inline"
+              role="search">
+              <div class="input-group input-group-lg w-100">
+                <input
+                  id="project-searchInput"
+                  name="condQuery"
+                  placeholder="Suche in 160 Dokumenten"
+                  class="form-control search-query"
+                  type="text" />
+                <button type="submit" class="btn text-white">
+                  <i class="fas fa-search search-button__icon"></i>
+                </button>
+              </div>
+            </form>
+          </div>
         </div>
-        <div class="col-md-4">
-          <h3>
-            <span class="fas fa-check"></span>
-            fertig
-          </h3>
+        <div class="project-search__text">
           <p>
-            MIR ist eine MyCoRe-Software, die mit nur wenigen Anpassungen - so wie sie ist - als Repositorium
-            eingesetzt werden kann.
-          </p>
-          <p>
-            <a
-              class="btn btn-secondary"
-              href="https://www.mycore.de/documentation/getting_started/gs_mir_install/"
-              role="button">
-              weitere Informationen »
-            </a>
-          </p>
-        </div>
-        <div class="col-md-4">
-          <h3>
-            <span class="fas fa-bolt"></span>
-            mächtig
-          </h3>
-          <p>
-            MIR verwendet das mächtige und bewährte MODS-Datenmodell. Den Kern der Webanwendung bildet MyCoRe mit einer
-            Vielzahl von Funktionen.
-          </p>
-          <p>
-            <a class="btn btn-secondary" href="https://www.mycore.de/site/features/" role="button">
-              weitere Informationen »
-            </a>
-          </p>
-        </div>
-        <div class="col-md-4">
-          <h3>
-            <span class="fas fa-heart"></span>
-            lebendig
-          </h3>
-          <p>
-            MIR basiert auf dem Software-Kern MyCoRe, der kontinuierlich weiter entwickelt wird. Eine lebendige
-            Community setzt MIR in ihren Anwendungen ein.
-          </p>
-          <p>
-            <a class="btn btn-secondary" href="https://www.mycore.de/site/community/contact/" role="button">
-              weitere Informationen »
-            </a>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
           </p>
         </div>
       </div>
     </div>
+
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="project-infobox">
+          <h2 class="project-infobox__title">Das Virtuelle Schaudepot Südniedersachsen im Kulturerbeportal Niedersachsen</h2>
+          <div class="row">
+            <div class="col-auto project-infobox__logo">
+              <img src="../images/logo-kulturerbe.png" />
+            </div>
+            <div class="col project-infobox__text">
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mir-break-free">
+      <div class="project-institutions">
+        <div class="container project-institutions__title">
+          <h2>Einrichtungen</h2>
+        </div>
+        <div class="project-institutions__tiles">
+          <div class="project-institutions__tile">
+            <h3>Heimatmuseum Bevern</h3>
+            <a href="institutions/heimatmuseum_bevern.xml">
+              <img src="../images/institutions/bevern-ccbysa-Frank-H-aus-B_846.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Gedenkstätte KZ Moringen</h3>
+            <a href="institutions/kz_gedenkstaette_moringen.xml">
+              <img src="../images/institutions/Moringen_ccbysa-axel-hindemith_846.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Heimatmuseum Duderstadt</h3>
+            <a href="institutions/heimatmuseum_duderstadt.xml">
+              <img src="../images/institutions/duderstadt-ccbysa-criemenschneider_846.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Heimatmuseum Northeim</h3>
+            <a href="institutions/heimatmuseum_northeim.xml">
+              <img src="../images/institutions/Northeim_Heimatmuseum_Aussenansicht-01_2021-10-01_11-27-33_CCBY_Ralf-Koenig_0.jpg_846.webp" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Städtisches Museum Seesen</h3>
+            <a href="institutions/staedtisches_museum_seesen.xml">
+              <img src="../images/institutions/Seesen-ccbysa-dirk-stroscheinJPG_846.jpeg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Museum Uslar</h3>
+            <a href="institutions/museum_uslar.xml">
+              <img src="../images/institutions/uslar-ccbysa-c-riemenschneider_846.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Oberharzer Bergwerksmuseum Clausthal-Zellerfeld</h3>
+            <a href="institutions/oberharzer_bergwerksmuseum_clausthal_zellerfeld.xml">
+              <img src="../images/institutions/Clausthal-ccbysa-criemenschneider_423.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Städtisches Museum Hann.Münden</h3>
+            <a href="institutions/museum_hann_muenden.xml">
+              <img src="../images/institutions/hamue-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Museum im Ritterhaus Osterode</h3>
+            <a href="institutions/museum_ritterhaus_osterode.xml">
+              <img src="../images/institutions/osterode-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Wintersport- und Heimatmuseum Bad Sachsa</h3>
+            <a href="institutions/heimatmuseum_bad_sachsa.xml">
+              <img src="../images/institutions/badsachsa-ccbysa-dorota-schmidt_846.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Historische Sammlung Groß Schneen</h3>
+            <a href="institutions/historische_sammlung_gross_schneen.xml">
+              <img src="../images/institutions/GrSchneen-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
+            </a>
+          </div>
+          <div class="project-institutions__tile">
+            <h3>Museum Schloss Fürstenberg</h3>
+            <a href="institutions/museum_schloss_fuerstenberg.xml">
+              <img src="../images/institutions/Fuerstenberg_Museum_Schloss_Fuerstenberg_Aussenaufnahme-10_2021-09-02_15-14-17_CCBY_Ralf-Koenig.jpg_846.webp" />
+            </a>
+          </div>
+        </div>
+        <p>
+
+        </p>
+      </div>
+    </div>
+
+    <script src="../js/jquery.number.js"></script>
+    <script>
+      $( document ).ready(function() {
+        $.ajax({
+          type: "GET",
+          url: "../api/v1/search?q=objectType:mods AND state:published&amp;rows=0&amp;wt=json&amp;json.wrf=?",
+          dataType: "jsonp",
+          success: function (data) {
+            $('#project-searchInput').attr('placeholder', 'Suche in ' + $.number(data.response.numFound,0, ',', '.') + ' Dokumenten');
+          },
+        });
+      });
+    </script>
+
   </section>
 </MyCoReWebPage>

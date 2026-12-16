@@ -8,20 +8,18 @@
   </menu>
   <menu id="below" dir="/content/below">
     <label xml:lang="de">Footer-Menü</label>
-    <item href="/content/below/imprint.xml" type="intern">
-      <label xml:lang="de">Impressum</label>
-    </item>
+
     <item href="/content/below/contact.xml" type="intern">
       <label xml:lang="de">Kontakt</label>
     </item>
-  </menu>
-  <menu id="search">
-    <label xml:lang="de">Erweiterte Suche</label>
-    <item href="/content/search/complex_intern.xed" type="intern">
-      <label xml:lang="de">Erweiterte Suche</label>
+    <item href="/content/below/imprint.xml" type="intern">
+      <label xml:lang="de">Impressum</label>
     </item>
-    <item href="/content/search/complex.xed" type="intern">
-      <label xml:lang="de">Erweiterte Suche</label>
+    <item href="/content/below/accessibility.xml" type="intern">
+      <label xml:lang="de">Barrierefreiheit</label>
+    </item>
+    <item href="/content/below/rights.xml" type="intern">
+      <label xml:lang="de">Datenschutz</label>
     </item>
   </menu>
   <menu id="institutions">
@@ -66,10 +64,19 @@
       <label xml:lang="de">Oberharzer Bergwerksmuseum</label>
     </item>
   </menu>
+  <menu id="search">
+    <label xml:lang="de">Erweiterte Suche</label>
+    <item href="/content/search/complex_intern.xed" type="intern">
+      <label xml:lang="de">Erweiterte Suche</label>
+    </item>
+    <item href="/content/search/complex.xed" type="intern">
+      <label xml:lang="de">Erweiterte Suche</label>
+    </item>
+  </menu>
   <menu id="about">
-    <label xml:lang="de">Über das Projekt</label>
+    <label xml:lang="de">Über uns</label>
     <item href="/content/about.xml" type="intern">
-      <label xml:lang="de">Über das Projekt</label>
+      <label xml:lang="de">Über uns</label>
     </item>
   </menu>
   <menu id="user">

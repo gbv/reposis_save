@@ -10,7 +10,13 @@
 // XX-Large devices (larger desktops)
 // No media query since the xxl breakpoint has no upper bound on its width
 
-
+// todo: remove this from mir
+// breaks bs variables
+.pagination {
+  a {
+    color: black;
+  }
+}
 
 // X-Large devices (large desktops, less than 1400px)
 @include media-breakpoint-down(xxl) {

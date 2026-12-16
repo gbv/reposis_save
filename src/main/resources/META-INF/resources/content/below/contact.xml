@@ -5,6 +5,17 @@
       <div class="col-md-12" lang="de">
         <h2>Kontakt</h2>
         <contact-entry>
+          <name>Landschaftsverband Südniedersachsen e.V.</name>
+          <address>
+            <street>Berliner Straße 4</street>
+            <postal-code>37073</postal-code>
+            <city>Göttingen</city>
+          </address>
+          <phone>0551 63443264</phone>
+          <email>gst@landschaftsverband.org</email>
+          <website>https://landschaftsverband.org</website>
+        </contact-entry>
+        <contact-entry>
           <name>Oberharzer Bergwerksmuseum</name>
           <contact-person>Justus Teicke</contact-person>
           <contact-person>Axel Funke</contact-person>
@@ -57,9 +68,9 @@
         <contact-entry>
           <name>Heimatmuseum Duderstadt</name>
           <contact-person>Sandra Kästner</contact-person>
-          <address>
-            <street>Bei der Oberkirche 3</street>
-          </address>
+          <!-- address>
+            <street>geschlossen</street>
+          </address -->
           <phone>05527 2539 / 05527-2144</phone>
           <email>s.kaestner@duderstadt.de</email>
           <website>https://www.duderstadt.de/portal/seiten/das-heimatmuseum-900000099-25420.html</website>
@@ -146,17 +157,6 @@
           <phone>05381 48891</phone>
           <email>museum@seesen.de</email>
           <website>https://www.museum-seesen.de/Städtisches-Museum/</website>
-        </contact-entry>
-        <contact-entry>
-          <name>Landschaftsverband Südniedersachsen e.V.</name>
-          <address>
-            <street>Berliner Straße 4</street>
-            <postal-code>37073</postal-code>
-            <city>Göttingen</city>
-          </address>
-          <phone>0551 63443264</phone>
-          <email>gst@landschaftsverband.org</email>
-          <website>https://landschaftsverband.org</website>
         </contact-entry>
       </div>
     </div>
