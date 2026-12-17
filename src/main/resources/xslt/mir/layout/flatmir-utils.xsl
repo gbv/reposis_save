@@ -3,7 +3,6 @@
   xmlns:mcri18n="http://www.mycore.de/xslt/i18n"
   xmlns:mcrversion="http://www.mycore.de/xslt/mcrversion"
   xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-  xmlns:mcracl="http://www.mycore.de/xslt/acl"
   exclude-result-prefixes="#all">
 
   <xsl:import href="resource:xslt/mir/layout/common.xsl" />
@@ -122,14 +121,6 @@
                     </xsl:choose>
                   </xsl:attribute>
                 </input>
-                <xsl:choose>
-                  <xsl:when test="contains($isSearchAllowedForCurrentUser, 'true')">
-                    <input name="owner" type="hidden" value="createdby:*" />
-                  </xsl:when>
-                   <xsl:when test="not(mcracl:is-current-user-guest-user())">
-                    <input name="owner" type="hidden" value="createdby:{$CurrentUser}" />
-                  </xsl:when>
-                </xsl:choose>
                 <button type="submit" class="btn text-white">
                   <i class="fas fa-search search-button__icon"></i>
                 </button>
