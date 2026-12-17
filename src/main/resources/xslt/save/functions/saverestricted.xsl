@@ -10,6 +10,7 @@
     <xsl:param name="element" as="element()" />
     <xsl:sequence select="exists($element[
       self::mods:note[@type = 'ownership']
+      | self::mods:physicalLocation[@type = 'discovery'][parent::mods:location]
       | self::mods:shelfLocator[parent::mods:location]
       | self::mods:identifier[@type = 'kuni']
     ])" />
