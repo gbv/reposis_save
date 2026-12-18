@@ -31,13 +31,6 @@
         </p>
       </div>
     </div>
-    <div class="mir-break-free mir-break-free--silver">
-      <div class="container">
-        <div class="pt-3 pb-3">
-          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_northeim%22">Alle Objekte der Einrichtung</a>
-        </div>
-      </div>
-    </div>
     <save-institution-objects institution="heimatmuseum_northeim" />
   </section>
   <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">

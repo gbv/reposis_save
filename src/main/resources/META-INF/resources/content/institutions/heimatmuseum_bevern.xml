@@ -39,20 +39,7 @@
         </p>
       </div>
     </div>
-
     <save-institution-objects institution="heimatmuseum_bevern" />
-
-    <!--
-    <div class="mir-break-free mir-break-free-[remove me when uncomment]-silver">
-      <div class="container">
-        <div class="pt-3 pb-3">
-          <save-institution-objects institution="heimatmuseum_bevern" />
-          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_bevern%22">Alle Objekte der Einrichtung</a>
-        </div>
-      </div>
-    </div>
-    -->
-
   </section>
   <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">
     <p>Hier folgen Informationen zur Einrichtung.</p>
