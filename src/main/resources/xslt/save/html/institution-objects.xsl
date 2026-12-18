@@ -16,7 +16,8 @@
     <xsl:variable name="owner" select="if (mcracl:is-current-user-guest-user()) then '-*:*' else '*:*'" />
     <xsl:variable name="docs" select="
       if ($institution = '') then () else document(concat(
-        'solr:requestHandler:find:condQuery=*',
+        'solr:q=', encode-for-uri('*:*'),
+        '&amp;fq=objectType%3Amods',
         '&amp;fq=', encode-for-uri($institution-query),
         '&amp;owner=', encode-for-uri($owner),
         '&amp;rows=', $rows,
