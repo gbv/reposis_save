@@ -36,13 +36,6 @@
         </p>
       </div>
     </div>
-    <div class="mir-break-free mir-break-free--silver">
-      <div class="container">
-        <div class="pt-3 pb-3">
-          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_hann_muenden%22">Alle Objekte der Einrichtung</a>
-        </div>
-      </div>
-    </div>
     <save-institution-objects institution="museum_hann_muenden" />
   </section>
   <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">
