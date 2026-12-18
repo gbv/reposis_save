@@ -7,8 +7,12 @@
     </div>
 
     <div class="project-intro">
+      <h3>Virtuelles Zentraldepot Südniedersachsen </h3>
       <p>
-        Das Projekt SAVe zielt darauf ab, die kulturgeschichtlichen Schätze der Museen in Südniedersachsen zu erfassen, zu bewahren und virtuell zugänglich zu machen. Die Museen und Archive in Südniedersachsen verfügen über ein breites Spektrum an Objekten und Archivalien, von wertvollen Kunstwerken bis zu Alltagsgegenständen. Sie verfügen jedoch häufig nicht über die Ressourcen, die Objekte nach heutigen Standards zu dokumentieren und zu lagern.
+        Die Museen und Archive in Südniedersachsen verfügen über ein breites Spektrum an Alltagsschätzen und Zeugnissen regionaler Geschichte – von Kunstwerken bis zu Gebrauchsgegenständen, die zusammen ein Archiv der materiellen Kultur Südniedersachsens bilden."
+      </p>
+      <p>
+        Das Virtuelle Zentraldepot versammelt die digitalisierten Objekte der Museen, um die Zusammenarbeit zwischen den Einrichtungen zu erleichtern, die Notfallvorsorge zu verbessern und Objekte für die Forschung zugänglich zu machen. Ausgewählte Objekte werden hier und im Kulturerbeportal Niedersachsen öffentlich präsentiert.
       </p>
     </div>
 
@@ -37,7 +41,7 @@
         </div>
         <div class="project-search__text">
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            Entdecken Sie das Virtuelle Zentraldepot Südniedersachsen!
           </p>
         </div>
       </div>
@@ -67,82 +71,140 @@
           <h2>Einrichtungen</h2>
         </div>
         <div class="project-institutions__tiles">
-          <div class="project-institutions__tile">
-            <h3>Heimatmuseum Bevern</h3>
-            <a href="institutions/heimatmuseum_bevern.xml">
-              <img src="../images/institutions/bevern-ccbysa-Frank-H-aus-B_846.jpg" />
-            </a>
-          </div>
-          <div class="project-institutions__tile">
-            <h3>Gedenkstätte KZ Moringen</h3>
-            <a href="institutions/kz_gedenkstaette_moringen.xml">
-              <img src="../images/institutions/Moringen_ccbysa-axel-hindemith_846.jpg" />
-            </a>
-          </div>
-          <div class="project-institutions__tile">
-            <h3>Heimatmuseum Duderstadt</h3>
-            <a href="institutions/heimatmuseum_duderstadt.xml">
-              <img src="../images/institutions/duderstadt-ccbysa-criemenschneider_846.jpg" />
-            </a>
-          </div>
-          <div class="project-institutions__tile">
-            <h3>Heimatmuseum Northeim</h3>
-            <a href="institutions/heimatmuseum_northeim.xml">
-              <img src="../images/institutions/Northeim_Heimatmuseum_Aussenansicht-01_2021-10-01_11-27-33_CCBY_Ralf-Koenig_0.jpg_846.webp" />
-            </a>
-          </div>
-          <div class="project-institutions__tile">
-            <h3>Städtisches Museum Seesen</h3>
-            <a href="institutions/staedtisches_museum_seesen.xml">
-              <img src="../images/institutions/Seesen-ccbysa-dirk-stroscheinJPG_846.jpeg" />
-            </a>
-          </div>
-          <div class="project-institutions__tile">
-            <h3>Museum Uslar</h3>
-            <a href="institutions/museum_uslar.xml">
-              <img src="../images/institutions/uslar-ccbysa-c-riemenschneider_846.jpg" />
-            </a>
-          </div>
-          <div class="project-institutions__tile">
-            <h3>Oberharzer Bergwerksmuseum Clausthal-Zellerfeld</h3>
-            <a href="institutions/oberharzer_bergwerksmuseum_clausthal_zellerfeld.xml">
-              <img src="../images/institutions/Clausthal-ccbysa-criemenschneider_423.jpg" />
-            </a>
-          </div>
-          <div class="project-institutions__tile">
-            <h3>Städtisches Museum Hann.Münden</h3>
-            <a href="institutions/museum_hann_muenden.xml">
-              <img src="../images/institutions/hamue-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
-            </a>
-          </div>
-          <div class="project-institutions__tile">
-            <h3>Museum im Ritterhaus Osterode</h3>
-            <a href="institutions/museum_ritterhaus_osterode.xml">
-              <img src="../images/institutions/osterode-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
-            </a>
-          </div>
+
           <div class="project-institutions__tile">
             <h3>Wintersport- und Heimatmuseum Bad Sachsa</h3>
             <a href="institutions/heimatmuseum_bad_sachsa.xml">
               <img src="../images/institutions/badsachsa-ccbysa-dorota-schmidt_846.jpg" />
             </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Dorota Schmidt / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
           </div>
+
           <div class="project-institutions__tile">
-            <h3>Historische Sammlung Groß Schneen</h3>
-            <a href="institutions/historische_sammlung_gross_schneen.xml">
-              <img src="../images/institutions/GrSchneen-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
+            <h3>Heimatmuseum Bevern</h3>
+            <a href="institutions/heimatmuseum_bevern.xml">
+              <img src="../images/institutions/bevern-ccbysa-Frank-H-aus-B_846.jpg" />
             </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Frank H. aus B. / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
           </div>
+
+          <div class="project-institutions__tile">
+            <h3>Oberharzer Bergwerksmuseum Clausthal-Zellerfeld</h3>
+            <a href="institutions/oberharzer_bergwerksmuseum_clausthal_zellerfeld.xml">
+              <img src="../images/institutions/Clausthal-ccbysa-criemenschneider_423.jpg" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: C. Riemenschneider / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+
+          <div class="project-institutions__tile">
+            <h3>Heimatmuseum Duderstadt</h3>
+            <a href="institutions/heimatmuseum_duderstadt.xml">
+              <img src="../images/institutions/duderstadt-ccbysa-criemenschneider_846.jpg" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: C. Riemenschneider / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+
           <div class="project-institutions__tile">
             <h3>Museum Schloss Fürstenberg</h3>
             <a href="institutions/museum_schloss_fuerstenberg.xml">
               <img src="../images/institutions/Fuerstenberg_Museum_Schloss_Fuerstenberg_Aussenaufnahme-10_2021-09-02_15-14-17_CCBY_Ralf-Koenig.jpg_846.webp" />
             </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Ralf Koenig / </span>
+              <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</a>
+            </div>
           </div>
-        </div>
-        <p>
 
-        </p>
+          <div class="project-institutions__tile">
+            <h3>Historische Sammlung Groß Schneen</h3>
+            <a href="institutions/historische_sammlung_gross_schneen.xml">
+              <img src="../images/institutions/GrSchneen-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Landschaftsverband Südniedersachsen / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+
+          <div class="project-institutions__tile">
+            <h3>Städtisches Museum Hann.Münden</h3>
+            <a href="institutions/museum_hann_muenden.xml">
+              <img src="../images/institutions/hamue-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Landschaftsverband Südniedersachsen / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+
+          <div class="project-institutions__tile">
+            <h3>Gedenkstätte KZ Moringen</h3>
+            <a href="institutions/kz_gedenkstaette_moringen.xml">
+              <img src="../images/institutions/Moringen_ccbysa-axel-hindemith_846.jpg" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Axel Hindemith / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+
+          <div class="project-institutions__tile">
+            <h3>Heimatmuseum Northeim</h3>
+            <a href="institutions/heimatmuseum_northeim.xml">
+              <img src="../images/institutions/Northeim_Heimatmuseum_Aussenansicht-01_2021-10-01_11-27-33_CCBY_Ralf-Koenig_0.jpg_846.webp" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Ralf Koenig / </span>
+              <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</a>
+            </div>
+          </div>
+
+          <div class="project-institutions__tile">
+            <h3>Museum im Ritterhaus Osterode</h3>
+            <a href="institutions/museum_ritterhaus_osterode.xml">
+              <img src="../images/institutions/osterode-ccbysa-landschaftsverband-suedniedersachsen_846.jpg" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Landschaftsverband Südniedersachsen / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+
+          <div class="project-institutions__tile">
+            <h3>Städtisches Museum Seesen</h3>
+            <a href="institutions/staedtisches_museum_seesen.xml">
+              <img src="../images/institutions/Seesen-ccbysa-dirk-stroscheinJPG_846.jpeg" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: Dirk Stroschein / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+
+          <div class="project-institutions__tile">
+            <h3>Museum Uslar</h3>
+            <a href="institutions/museum_uslar.xml">
+              <img src="../images/institutions/uslar-ccbysa-c-riemenschneider_846.jpg" />
+            </a>
+            <div class="project-institutions__cc">
+              <span>Foto: C. Riemenschneider / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+
+        </div>
       </div>
     </div>
     <script src="../js/index.js"></script>
