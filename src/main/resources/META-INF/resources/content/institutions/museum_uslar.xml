@@ -17,6 +17,7 @@
         </ul>
       </div>
     </div>
+    <save-institution-objects institution="museum_uslar" />
   </section>
   <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">
     <p>Hier folgen Informationen zur Einrichtung.</p>
