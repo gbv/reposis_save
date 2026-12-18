@@ -1,0 +1,137 @@
+/*  institution objects
+ *  - object list of an institution, rendered by the save-institution-objects element on WCMS pages
+ */
+
+// set the defaults for all responsive levels here (desktop first)
+// after that, use the media queryies to adujust the lower responsive levels
+
+// XX-Large devices (larger desktops)
+// No media query since the xxl breakpoint has no upper bound on its width
+
+.save-institution-objects {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+
+  &__title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3rem 2rem;
+  }
+
+  &__item {
+    display: flex;
+    gap: 1.25rem;
+  }
+
+  &__thumbnail {
+    flex: 0 0 78px;
+    height: 110px;
+    overflow: hidden;
+    border-radius: 4px;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background-color: white;
+      border: 1px solid $saveBlue;
+      border-radius: 4px;
+    }
+  }
+
+  &__body {
+    min-width: 0;
+
+    .mir-badge-container {
+      margin-bottom: .5rem;
+    }
+  }
+
+  &__item-title {
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: .5rem;
+    hyphens: auto;
+
+    a {
+      text-decoration: none;
+    }
+  }
+
+  &__abstract {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    overflow: hidden;
+    margin-bottom: 0;
+    hyphens: auto;
+  }
+
+  &__more {
+    margin-top: 3rem;
+    text-align: center;
+
+    .btn {
+      color: $body-color;
+      background-color: transparent;
+      border-color: $primary;
+      border-radius: 8px;
+      padding: .75rem 1.5rem;
+
+      &:hover,
+      &:focus {
+        color: white;
+        background-color: $primary;
+      }
+    }
+  }
+}
+
+// X-Large devices (large desktops, less than 1400px)
+@include media-breakpoint-down(xxl) {
+  // add/overwrite styles for responsive level xl and lower
+}
+
+// Large devices (desktops, less than 1200px)
+@include media-breakpoint-down(xl) {
+  // lg and lower
+}
+
+// Medium devices (tablets, less than 992px)
+@include media-breakpoint-down(lg) {
+  // md and lower
+  .save-institution-objects {
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+// Small devices (landscape phones, less than 768px)
+@include media-breakpoint-down(md) {
+  // sm and lower
+  .save-institution-objects {
+    &__list {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2rem;
+    }
+  }
+}
+
+// X-Small devices (portrait phones, less than 576px)
+@include media-breakpoint-down(sm) {
+  // xs
+  .save-institution-objects {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

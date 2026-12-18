@@ -100,6 +100,12 @@
       &__title {
         margin-bottom: 2rem;
       }
+      &__logo {
+        flex-basis: 33%;
+        img {
+          width: 100%;
+        }
+      }
     }
     .project-institutions {
       padding-top: 3rem;
@@ -159,6 +165,9 @@
     }
     .project-search {
       padding-left: 0;
+      &__text {
+        padding-left: 0;
+      }
     }
     .project-infobox {
       padding-left: 0;
