@@ -5,6 +5,11 @@
 // set the defaults for all responsive levels here (desktop first)
 // after that, use the media queryies to adujust the lower responsive levels
 
+.result_list #hit_list .hit_item .hit_icon img:is([src*="/api/iiif/"], [data-iiif-jwt]) {
+  height: 100%;
+  object-fit: cover;
+}
+
 // XX-Large devices (larger desktops)
 // No media query since the xxl breakpoint has no upper bound on its width
 
