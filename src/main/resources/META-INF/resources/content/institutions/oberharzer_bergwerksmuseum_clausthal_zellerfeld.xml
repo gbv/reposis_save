@@ -4,19 +4,34 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Oberharzer Bergwerksmuseum Clausthal-Zellerfeld</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/Clausthal-ccbysa-criemenschneider.jpg"
+              alt="Außenansicht des Oberharzer Bergwerksmuseums in Clausthal-Zellerfeld" />
+            <div class="project-institutions__cc">
+              <span>Foto: C. Riemenschneider / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Bornhardtstraße 16<br/>
+                38678 Clausthal-Zellerfeld<br/>
+                Telefon: +49(0)5323-98950<br/>
+                info@oberharzerbergwerksmuseum.de<br/>
+                <a href="https://www.oberharzerbergwerksmuseum.de/" target="_blank" rel="noopener">https://www.oberharzerbergwerksmuseum.de</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Das Museum für Technik und Kulturgeschichte und UNESCO-Welterbe Infozentrum wurde 1892 als „Oberharzer Museum“ gegründet und war bis 1972 das Museum des Kreises Zellerfeld. Seit 1929 eingerichtete Ausstellungshäuser mit Schaubergwerk und Freilichtmuseum vermitteln die Arbeits- und Lebenswelt einer Bevölkerung, deren alleinige Lebensgrundlage der Bergbau auf silberhaltige Erze war.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aoberharzer_bergwerksmuseum_clausthal_zellerfeld%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.oberharzerbergwerksmuseum.de/">Website der Einrichtung</a>
-          </li>
-        </ul>
       </div>
     </div>
+    <save-institution-objects institution="oberharzer_bergwerksmuseum_clausthal_zellerfeld" />
   </section>
   <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">
     <p>Hier folgen Informationen zur Einrichtung.</p>

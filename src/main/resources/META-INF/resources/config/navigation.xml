@@ -33,35 +33,35 @@
     <item href="/content/institutions/heimatmuseum_bevern.xml" type="intern">
       <label xml:lang="de">Heimatmuseum Bevern</label>
     </item>
+    <item href="/content/institutions/oberharzer_bergwerksmuseum_clausthal_zellerfeld.xml" type="intern">
+      <label xml:lang="de">Oberharzer Bergwerksmuseum</label>
+    </item>
     <item href="/content/institutions/heimatmuseum_duderstadt.xml" type="intern">
       <label xml:lang="de">Heimatmuseum Duderstadt</label>
     </item>
-    <item href="/content/institutions/heimatmuseum_northeim.xml" type="intern">
-      <label xml:lang="de">Heimatmuseum Northeim</label>
+    <item href="/content/institutions/museum_schloss_fuerstenberg.xml" type="intern">
+      <label xml:lang="de">Museum Schloss Fürstenberg</label>
     </item>
     <item href="/content/institutions/historische_sammlung_gross_schneen.xml" type="intern">
       <label xml:lang="de">Hist. Sammlung Groß Schneen</label>
     </item>
-    <item href="/content/institutions/kz_gedenkstaette_moringen.xml" type="intern">
-      <label xml:lang="de">KZ-Gedenkstätte Moringen</label>
-    </item>
     <item href="/content/institutions/museum_hann_muenden.xml" type="intern">
       <label xml:lang="de">Museum Hann. Münden</label>
     </item>
+    <item href="/content/institutions/kz_gedenkstaette_moringen.xml" type="intern">
+      <label xml:lang="de">KZ-Gedenkstätte Moringen</label>
+    </item>
+    <item href="/content/institutions/heimatmuseum_northeim.xml" type="intern">
+      <label xml:lang="de">Heimatmuseum Northeim</label>
+    </item>
     <item href="/content/institutions/museum_ritterhaus_osterode.xml" type="intern">
       <label xml:lang="de">Museum im Ritterhaus Osterode</label>
-    </item>
-    <item href="/content/institutions/museum_schloss_fuerstenberg.xml" type="intern">
-      <label xml:lang="de">Museum Schloss Fürstenberg</label>
     </item>
     <item href="/content/institutions/staedtisches_museum_seesen.xml" type="intern">
       <label xml:lang="de">Museum Seesen</label>
     </item>
     <item href="/content/institutions/museum_uslar.xml" type="intern">
       <label xml:lang="de">Museum Uslar</label>
-    </item>
-    <item href="/content/institutions/oberharzer_bergwerksmuseum_clausthal_zellerfeld.xml" type="intern">
-      <label xml:lang="de">Oberharzer Bergwerksmuseum</label>
     </item>
   </menu>
   <menu id="search">

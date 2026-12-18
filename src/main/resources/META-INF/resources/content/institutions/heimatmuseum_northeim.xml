@@ -4,19 +4,34 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Heimatmuseum Northeim</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/Northeim_Heimatmuseum_Aussenansicht-01_2021-10-01_11-27-33_CCBY_Ralf-Koenig_0.jpg.webp"
+              alt="Außenansicht des Heimatmuseums Northeim" />
+            <div class="project-institutions__cc">
+              <span>Foto: Ralf Koenig / </span>
+              <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Am Münster 32/33<br/>
+                37154 Northeim<br/>
+                Telefon: +49(5551)65060<br/>
+                museum@northeim.de<br/>
+                <a title="https://www.northeim.de/tourismus-kultur/museum-stadthalle-buergersaal/museum.html" href="https://www.northeim.de/tourismus-kultur/museum-stadthalle-buergersaal/museum.html" target="_blank" rel="noopener">https://www.northeim.de/tourismus-kultur/museum-stadthalle-buergersaal/museum.html</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Das Fachwerkhaus St. Spiritus, das 1478 erstmals urkundlich erwähnt und 1500 nach Süden erweitert wurde, hatte über Jahrhunderte hinweg die Funktion eines Hospitals, in dem ehrbare Northeimer im Alter Unterkunft finden konnten. Heute befindet sich in dem bauhistorisch bedeutenden Gebäude das Heimatmuseum.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_northeim%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.northeim.de/tourismus-kultur/museum-stadthalle-buergersaal/museum.html">Website der Einrichtung</a>
-          </li>
-        </ul>
       </div>
     </div>
+    <save-institution-objects institution="heimatmuseum_northeim" />
   </section>
   <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">
     <p>Hier folgen Informationen zur Einrichtung.</p>

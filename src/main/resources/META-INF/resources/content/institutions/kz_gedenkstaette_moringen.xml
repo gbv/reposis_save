@@ -4,19 +4,39 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>KZ-Gedenkstätte Moringen</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/Moringen_ccbysa-axel-hindemith.jpg"
+              alt="Ausstellungsraum der Gedenkstätte KZ Moringen mit Glasvitrinen" />
+            <div class="project-institutions__cc">
+              <span>Foto: Axel Hindemith / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Lange Str. 58, <br/>
+                  37186 Moringen
+              </p>
+              <p>Tel.: +49 5554 2520</p>
+              <p>
+                <a href="mailto:info@gedenkstaette-moringen.de">info@gedenkstaette-moringen.de</a>
+              </p>
+              <p>
+                <a href="https://www.gedenkstaette-moringen.de">https://www.gedenkstaette-moringen.de</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Moringen, eine Kleinstadt in Südniedersachsen, war von 1933 bis 1945 Standort dreier aufeinanderfolgender Konzentrationslager, die in den Gebäuden des 1738 errichteten „Werkhauses“ untergebracht waren. Heute nutzt das Maßregelvollzugszentrum Niedersachsen einzelne der ehemaligen KZ-Gebäude. Nach 1945 wurde die NS-Geschichte lange verdrängt, bis in den 1980er Jahren eine Bürgerinitiative die Erinnerung wiederbelebte. 1989 gründete sich der Verein „Lagergemeinschaft und Gedenkstätte KZ Moringen e.V.“, der seit 1993 die KZ-Gedenkstätte in einem ehemaligen Torhaus betreibt.
+
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Akz_gedenkstaette_moringen%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.gedenkstaette-moringen.de/">Website der Einrichtung</a>
-          </li>
-        </ul>
       </div>
     </div>
+    <save-institution-objects institution="kz_gedenkstaette_moringen" />
   </section>
   <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">
     <p>Hier folgen Informationen zur Einrichtung.</p>
