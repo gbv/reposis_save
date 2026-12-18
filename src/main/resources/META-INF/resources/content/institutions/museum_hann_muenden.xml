@@ -4,17 +4,43 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Städtisches Museum Hann. Münden</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/hamue-ccbysa-landschaftsverband-suedniedersachsen.jpg"
+              alt="Fachwerkgebäude des Städtischen Museums Hann. Münden" />
+            <div class="project-institutions__cc">
+              <span>Foto: Landschaftsverband Südniedersachsen / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Städtisches Museum Hann.Münden<br/>
+                Schlossplatz 5<br/>
+                Welfenschloss<br/>
+                34346 Hann. Münden
+              </p>
+              <p>Tel.: 05541 75-347</p>
+              <p>Mail: <a href="mailto:Museum@Hann.Muenden.de" target="_blank" rel="noopener">Museum@Hann.Muenden.de</a>
+              </p>
+              <p>
+                <a href="https://www.hann.muenden.de/Leben-Kultur/Kultur/Städtisches-Museum/" target="_blank" rel="noopener">https://www.hann.muenden.de/Leben-Kultur/Kultur/Städtisches-Museum/</a>
+              </p>
+                    </div>
+          </div>
+        </div>
         <p>
-          ...
+          1898 als "Altertümer- und Eberlein-Museum" im Weserrenaissanceschloss der Stadt eröffnet, präsentiert das heutige Städtische Museum Hann.Münden auf drei Etagen die Geschichte der Drei-Flüsse Stadt. Neben zahlreichen archäologischen Funden und vielfältigen Objekten aus der Handwerks- und Kulturgeschichte der Stadt beherbergt das Museum auch eine prachtvolle Sammlung von Fayencen aus dem 18. und 19. Jahrhundert sowie Werke des Bildhauers Gustav Eberlein.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_hann_muenden%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.hann.muenden.de/museum">Website der Einrichtung</a>
-          </li>
-        </ul>
+      </div>
+    </div>
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_hann_muenden%22">Alle Objekte der Einrichtung</a>
+        </div>
       </div>
     </div>
     <save-institution-objects institution="museum_hann_muenden" />

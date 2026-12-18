@@ -4,17 +4,41 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Historische Sammlung Groß Schneen</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/GrSchneen-ccbysa-landschaftsverband-suedniedersachsen.jpg"
+              alt="Glasfenster in der historischen Sammlung Groß Schneen" />
+            <div class="project-institutions__cc">
+              <span>Foto: Landschaftsverband Südniedersachsen / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Landstraße 24A, <br/>
+                  37133 Friedland-Groß Schneen
+              </p>
+              <p>
+                <a href="mailto:heimatverein@gross-schneen.de" target="_blank" rel="noopener">heimatverein@gross-schneen.de</a>
+              </p>
+              <p>
+                <a href="https://www.heimatverein-gross-schneen.de" target="_blank" rel="noopener">https://www.heimatverein-gross-schneen.de</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          In unserer Sammlung können Sie viele Schätze aus vergangenen Tagen entdecken. Seit den 70er Jahren des 20. Jahrhunderts werden überwiegend Gegenstände aus dem dörflichen Handwerk und Gewerbe, der Landwirtschaft, der Hauswirtschaft, der Ernährung und den Genussmitteln sowie der Kultur- und Ortsgeschichte gesammelt. Ein großer Teil der Objekte stammt aus Groß Schneen.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Ahistorische_sammlung_gross_schneen%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.heimatverein-gross-schneen.de/m/seite/763306/die-sammlung.html">Website der Einrichtung</a>
-          </li>
-        </ul>
+      </div>
+    </div>
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Ahistorische_sammlung_gross_schneen%22">Alle Objekte der Einrichtung</a>
+        </div>
       </div>
     </div>
     <save-institution-objects institution="historische_sammlung_gross_schneen" />

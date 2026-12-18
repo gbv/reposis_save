@@ -4,17 +4,44 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Heimatmuseum Bad Sachsa</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/badsachsa-ccbysa-dorota-schmidt.jpg"
+              alt="Fachwerkhaus des Wintersport- und Heimatmuseums in Bad Sachsa" />
+            <div class="project-institutions__cc">
+              <span>Foto: Dorota Schmidt / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Wintersport- und Heimatmuseum Bad Sachsa<br />
+                Hindenburgstraße 6<br/>
+                  37441 Bad Sachsa
+              </p>
+              <p>Tel. +49 (0)163 180 4788</p>
+              <p>
+                <a href="mailto:info@heimatmuseum-bad-sachsa.de" target="_blank" rel="noopener">info@heimatmuseum-bad-sachsa.de</a>
+              </p>
+              <p>
+                <a href="https://www.heimatmuseum-bad-sachsa.de" target="_blank" rel="noopener">https://www.heimatmuseum-bad-sachsa.de</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Gut 100 Jahre Wintersport auf Skiern und Kufen am Ravensberg - vom Skeleton über Lenkschlitten zum Bob und vom einfachen Davos-Schlitten zur Produktion der Firma Ski-Schäfer - bilden den einen Schwerpunkt.
+Der andere gibt spannende Einblicke in die Entwicklung vom Grenz- und Fuhrmannsort zur schmucken Kurstadt mit bester Luft und Villen der Harzer Bäderarchitektur (auch im Jugendstil). Besonderen Wert legen wir auf die Darstellung alter Berufe (Apotheker, Böttcher, Klempner, Polsterer, Schuhmacher...). Das Museum wird ehrenamtlich durch den Förderverein Heimatmuseum Bad Sachsa e.V. geführt.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_bad_sachsa%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.heimatmuseum-bad-sachsa.de/">Website der Einrichtung</a>
-          </li>
-        </ul>
+      </div>
+    </div>
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_bad_sachsa%22">Alle Objekte der Einrichtung</a>
+        </div>
       </div>
     </div>
     <save-institution-objects institution="heimatmuseum_bad_sachsa" />

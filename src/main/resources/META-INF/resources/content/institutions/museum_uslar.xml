@@ -4,17 +4,39 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Museum Uslar</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/uslar-ccbysa-c-riemenschneider.jpg"
+              alt="Fachwerkgebäude des Museums Uslar" />
+            <div class="project-institutions__cc">
+              <span>Foto: C. Riemenschneider / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Mühlentor 4 <br/>
+                37170 Uslar<br/>
+                <br/>
+                Tel: +49 5571/307-142 oder -220 <br/>
+                <br/>
+                E-Mail: althaus@uslar.de
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Die Bestände des Museums Uslar gehen auf eine Sammlung des Volksschullehrers Karl Witt zurück, die dieser ab 1935 anlegte. Nach Zwischenstationen im Keller des Alten Rathauses und im Götzenhof, richtete die Stadt Uslar im Jahr 1966 ihr Museum im Hattorffschen Hof ein, der 1677 errichtet wurde.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_uslar%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.uslar.de/portal/seiten/museum-uslar-900000171-30090.html">Website der Einrichtung</a>
-          </li>
-        </ul>
+      </div>
+    </div>
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_uslar%22">Alle Objekte der Einrichtung</a>
+        </div>
       </div>
     </div>
     <save-institution-objects institution="museum_uslar" />

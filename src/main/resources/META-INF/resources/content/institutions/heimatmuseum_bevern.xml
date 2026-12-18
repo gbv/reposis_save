@@ -4,20 +4,55 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Heimatmuseum Bevern</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/bevern-ccbysa-Frank-H-aus-B.jpg"
+              alt="Außenansicht des Heimatmuseums Bevern" />
+            <div class="project-institutions__cc">
+              <span>Foto: Frank H. aus B. / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Heimatmuseum der Samtgemeinde Bevern<br />
+                im Kulturzentrum Weserrenaissance Schloss Bevern<br />
+                Schloss 1<br />
+                37639 Bevern
+              </p>
+              <p>
+                Tel:: 05531 707148
+              </p>
+              <p>
+                <a href="mailto:kultur@landkreis-holzminden.de">kultur@landkreis-holzminden.de</a>
+              </p>
+              <p>
+                <a href="https://www.hkv-bevern.de" target="_blank" rel="noopener">www.hkv-bevern.de</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          1978 von Erich Sander gegründet, 2008 in seine jetzigen Räume im Schloss umgezogen, gibt es einen Einblick in die wechselvolle Geschichte von Schloss und Ort Bevern und zeigt den Alltag der Bewohner des ländlich geprägten kleinen Ortes. Anschaulich sind die Schmiede, die Schusterwerkstatt, der noch voll funktionsfähige Webstuhl und viele andere Gegenstände des täglichen Lebens. Selten zu sehen: eine Handdruckerei aus der Zeit vor 1960. Ein weiterer Raum beschäftigt sich mit der optischen Telegrafie; ein vergessenes Stück Kommunikationsgeschichte: 1832 wurde auf dem Burgberg bei Bevern die Station 28 der optischen Telegraphenlinie Berlin - Koblenz eingerichtet. Außerdem beherbergt das Museum eine große Anzahl aus dem Bereich Geologie, Mineralogie und Archäologie.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_bevern%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://schloss-bevern.de/?page_id=169">Website der Einrichtung</a>
-          </li>
-        </ul>
       </div>
     </div>
+
     <save-institution-objects institution="heimatmuseum_bevern" />
+
+    <!--
+    <div class="mir-break-free mir-break-free-[remove me when uncomment]-silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <save-institution-objects institution="heimatmuseum_bevern" />
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_bevern%22">Alle Objekte der Einrichtung</a>
+        </div>
+      </div>
+    </div>
+    -->
+
   </section>
   <section xml:lang="x-summary" title="Kurzbeschreibung für Objektseiten">
     <p>Hier folgen Informationen zur Einrichtung.</p>

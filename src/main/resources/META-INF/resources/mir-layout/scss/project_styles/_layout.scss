@@ -8,14 +8,18 @@
 // XX-Large devices (larger desktops)
 // No media query since the xxl breakpoint has no upper bound on its width
 
-  // 1320 container width
+  // negative indent needed to break free
+  // parent container width
+  // minus parent container padding -> content width
+  // minus window width -> available rest of the screen
+  // dived by 2 -> negative margin to left and right
   .mir-break-free {
     width: 100vw;
     padding-top: 0;
     padding-bottom: 0;
-    margin-left: calc(660px - 50vw);
-    margin-right: calc(660px - 50vw);
-    & > .container {
+    margin-left: calc(660px - var(--bs-gutter-x) * 0.5 - 50vw);
+    margin-right: calc(660px - var(--bs-gutter-x) * 0.5 - 50vw);
+    .container {
       padding-left: 0;
       padding-right: 0;
     }
@@ -29,8 +33,8 @@
   // add/overwrite styles for responsive level xl and lower
   // 1140 container width
   .mir-break-free {
-    margin-left: calc(570px - 50vw);
-    margin-right: calc(570px - 50vw);
+    margin-left: calc(570px - var(--bs-gutter-x) * 0.5 - 50vw);
+    margin-right: calc(570px - var(--bs-gutter-x) * 0.5 - 50vw);
   }
 }
 
@@ -39,8 +43,8 @@
   // lg and lower
   // 960 container width
   .mir-break-free {
-    margin-left: calc(480px - 50vw);
-    margin-right: calc(480px - 50vw);
+    margin-left: calc(480px - var(--bs-gutter-x) * 0.5 - 50vw);
+    margin-right: calc(480px - var(--bs-gutter-x) * 0.5 - 50vw);
   }
 }
 
@@ -49,8 +53,8 @@
   // md and lower
   // 720 container width
   .mir-break-free {
-    margin-left: calc(360px - 50vw);
-    margin-right: calc(360px - 50vw);
+    margin-left: calc(360px - var(--bs-gutter-x) * 0.5 - 50vw);
+    margin-right: calc(360px - var(--bs-gutter-x) * 0.5 - 50vw);
   }
 }
 
@@ -59,8 +63,8 @@
   // sm and lower
   // 540 container width
   .mir-break-free {
-    margin-left: calc(270px - 50vw);
-    margin-right: calc(270px - 50vw);
+    margin-left: calc(270px - var(--bs-gutter-x) * 0.5 - 50vw);
+    margin-right: calc(270px - var(--bs-gutter-x) * 0.5 - 50vw);
   }
 }
 
@@ -69,7 +73,11 @@
   // xs
   // 1140 container width
   .mir-break-free {
-    margin-left: 0;
-    margin-right: 0;
+    margin-left: calc(0px - var(--bs-gutter-x) * 0.5);
+    margin-right: calc(0px - var(--bs-gutter-x) * 0.5);
+    .container {
+      padding-left: calc(var(--bs-gutter-x) * 0.5);
+      padding-right: calc(var(--bs-gutter-x) * 0.5);
+    }
   }
 }
