@@ -4,17 +4,46 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Heimatmuseum Duderstadt</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/duderstadt-ccbysa-criemenschneider.jpg"
+              alt="Historische Urkunden und Siegel im Heimatmuseum Duderstadt" />
+            <div class="project-institutions__cc">
+              <span>Foto: C. Riemenschneider / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                aktuell kein öffentlich zugänglicher Standort.<br/>
+                Alternativ:<br/>
+                Stadtarchiv/Büro Heimatmuseum<br/>
+                Christian-Blank-Str.1 <br/>
+                37115 Duderstadt
+              </p>
+              <p>Tel.: +49 5527 2144</p>
+              <p>
+                Mail: <a href="mailto:stadtarchiv@duderstadt.de" target="_blank" rel="noopener">stadtarchiv@duderstadt.de</a>
+              </p>
+              <p>
+                <a href="https://www.duderstadt.de" target="_blank" rel="noopener">https://www.duderstadt.de</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Die Ausstellung Heimatmuseum Duderstadt bildet durch ihren umfassenden Bestand die Geschichte und Entwicklung der Stadt von der Ur- und Frühgeschichte, über das Mittelalter bis in die Gegenwart ab. Darüber hinaus ist sie Repräsentant der historisch gewachsenen Region Eichsfeld. Das politische, gesellschaftliche und kulturelle Leben in der Stadt, auf dem Land und in der Region lässt sich an Hand zahlreicher und vielfältiger Objekte nachzeichnen.
+Circa 12.000 Objekte aus den Bereichen Archäologie, Hand- und Kunsthandwerk, frühindustrielles Gewerbe, Kirchenkunst, Gesundheitswesen oder Schulen spiegeln dabei die wichtigsten Themenbereiche wider. Die Sammlung konstituiert sich aus städtischem Nachlass und wird enorm durch Nachlässe privater Personen bereichert.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_duderstadt%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.duderstadt.de/portal/seiten/das-heimatmuseum-900000099-25420.html">Website der Einrichtung</a>
-          </li>
-        </ul>
+      </div>
+    </div>
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Aheimatmuseum_duderstadt%22">Alle Objekte der Einrichtung</a>
+        </div>
       </div>
     </div>
     <save-institution-objects institution="heimatmuseum_duderstadt" />

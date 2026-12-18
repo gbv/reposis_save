@@ -4,17 +4,40 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Museum im Ritterhaus Osterode</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/osterode-ccbysa-landschaftsverband-suedniedersachsen.jpg"
+              alt="Fachwerkhaus des Museums im Ritterhaus Osterode" />
+            <div class="project-institutions__cc">
+              <span>Foto: Landschaftsverband Südniedersachsen / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>Rollberg 32<br/>
+                37520 Osterode am Harz
+              </p>
+              <p>Tel.: +49 (0)5522 919 793</p>
+              <p><a href="mailto:museum@osterode.de">museum@osterode.de</a>
+              </p>
+              <p>
+                <a href="https://www.osterode.de/portal/seiten/museum-im-ritterhaus-geschichte-erleben-912000654-21351.html">https://www.osterode.de/portal/seiten/museum-im-ritterhaus-geschichte-erleben-912000654-21351.html</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Schon von außen ist das historische Museumsgebäude aus dem 17. Jahrhundert mit seiner Ritterfigur ein echtes Highlight. Drinnen laden drei Etagen dazu ein, gemeinsam die Geschichte von Osterode am Harz und Umgebung zu entdecken. Das Museum macht die Lebenswelt der Menschen in Osterode vom Mittelalter bis ins 20. Jahrhundert lebendig.An den Mitmachstationen können Kinder und Erwachsene Geschichte spielerisch anfassen und erleben.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_ritterhaus_osterode%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.osterode.de/portal/seiten/museum-im-ritterhaus-geschichte-erleben-912000654-21351.html">Website der Einrichtung</a>
-          </li>
-        </ul>
+      </div>
+    </div>
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_ritterhaus_osterode%22">Alle Objekte der Einrichtung</a>
+        </div>
       </div>
     </div>
     <save-institution-objects institution="museum_ritterhaus_osterode" />

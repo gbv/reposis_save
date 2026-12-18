@@ -4,17 +4,38 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Museum Schloss Fürstenberg</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/Fuerstenberg_Museum_Schloss_Fuerstenberg_Aussenaufnahme-10_2021-09-02_15-14-17_CCBY_Ralf-Koenig.jpg.webp"
+              alt="Schloss Fürstenberg mit Blick auf das Museum" />
+            <div class="project-institutions__cc">
+              <span>Foto: Ralf Koenig / </span>
+              <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Museum Schloss Fürstenberg<br/>
+                Meinbrexener Straße 2<br/>
+                37699 Fürstenberg<br/>
+                Tel.: +49 5271 966 778 0<br/>
+                e-Mail: <a href="mailto:museum@fuerstenberg-schloss.com" target="_blank" rel="noopener">museum@fuerstenberg-schloss.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Norddeutschlands einziges Porzellanmuseum befindet sich im denkmalgeschützten, restaurierten Renaissanceschloss Fürstenberg, wo schon seit 1747 edles Manufakturporzellan hergestellt wird.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_schloss_fuerstenberg%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.fuerstenberg-schloss.com/schloss/museum">Website der Einrichtung</a>
-          </li>
-        </ul>
+      </div>
+    </div>
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Amuseum_schloss_fuerstenberg%22">Alle Objekte der Einrichtung</a>
+        </div>
       </div>
     </div>
     <save-institution-objects institution="museum_schloss_fuerstenberg" />

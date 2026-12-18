@@ -4,17 +4,40 @@
     <div class="row">
       <div class="col-md-12" lang="de">
         <h1>Städtisches Museum Seesen</h1>
+        <div class="institution-details">
+          <div class="institution-details__image">
+            <img
+              src="../../images/institutions/Seesen-ccbysa-dirk-stroscheinJPG.jpeg"
+              alt="Ausgestellte Keramik- und Töpferutensilien im Städtischen Museum Seesen" />
+            <div class="project-institutions__cc">
+              <span>Foto: Dirk Stroschein / </span>
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC-BY-SA</a>
+            </div>
+          </div>
+          <div class="institution-details__contact">
+            <div class="adresse">
+              <p>
+                Städtisches Museum Seesen<br/>
+                Wilhelmsplatz 4<br/>
+                38723 Seesen</p>
+              <p>Tel.: +49 5381 48891</p>
+              <p>Mail.: <a href="mailto:museum@seesen.de" target="_blank" rel="noopener">museum@seesen.de</a></p>
+              <p>
+                <a href="https://www.museum-seesen.de" target="_blank" rel="noopener">www.museum-seesen.de</a>
+              </p>
+            </div>
+          </div>
+        </div>
         <p>
-          ...
+          Das Städtische Museum Seesen befindet sich im ehemaligen Jagdschloss des Herzogs von Braunschweig, das dieser im 18. Jahrhundert nutzte. In der Folge wurde es Forstamt. 1964 eröffnete hier das damalige Heimatmuseum. Von Seesen aus haben viele Ideen und Innovationen ihren Weg in die Welt gefunden. Dies spiegelt sich in Ausstellung wie Sammlung wider: In Seesen werden 1830 die ersten deutschen Konservendosen vom Klempnermeister Züchner hergestellt, und er begründete damit die deutsche Konservenindustrie. Ende des 19. Jahrhunderts etablierte sich mit der Marke „Sonne“ (später Sonnen-Bassermann) die Lebensmittelindustrie am Standort Seesen. Israel Jacobson gründet 1801 eine Reformschule, die mit ihrem Gotteshaus, dem "Jacobstempel", zur Geburtsstätte und zum Symbol für das liberale Judentum weltweit wird. Heinrich Engelhard Steinweg baut in Seesen seine ersten Klaviere. 1850 wandert er mit seiner Familie nach New York aus. Dort gründet er das Weltunternehmen "Steinway &amp; Sons". Auch Musikerpersönlichkeiten wie Wilhelm Fitzenhagen und Louis Spohr stehen in Verbindung zu Seesen. Nach dem Zweiten Weltkrieg erfindet Gerhard Biewan in Seesen unter dem Firmennamen „magneto“ Spielzeug mit besonderer Anziehungskraft, das mit verblüffenden Magneteffekten viele Freunde nicht nur in Kinderzimmern gewinnt. Eine vielfältige stadtgeschichtliche Sammlung sowie eine umfangreiche Mineraliensammlung ergänzen diese Themenschwerpunkte.
         </p>
-        <ul>
-          <li>
-            <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Astaedtisches_museum_seesen%22">Objekte der Einrichtung anzeigen</a>
-          </li>
-          <li>
-            <a href="https://www.museum-seesen.de/">Website der Einrichtung</a>
-          </li>
-        </ul>
+      </div>
+    </div>
+    <div class="mir-break-free mir-break-free--silver">
+      <div class="container">
+        <div class="pt-3 pb-3">
+          <a href="../../servlets/solr/find?condQuery=*&amp;fq=category.top:%22mir_institutes%3Astaedtisches_museum_seesen%22">Alle Objekte der Einrichtung</a>
+        </div>
       </div>
     </div>
     <save-institution-objects institution="staedtisches_museum_seesen" />
