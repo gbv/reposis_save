@@ -18,7 +18,6 @@
       if ($institution = '') then () else document(concat(
         'solr:requestHandler:find:condQuery=*',
         '&amp;fq=', encode-for-uri($institution-query),
-        '&amp;owner=', encode-for-uri($owner),
         '&amp;rows=', $rows,
         '&amp;sort=', encode-for-uri('derCount desc,created desc')
       ))/response/result/doc
