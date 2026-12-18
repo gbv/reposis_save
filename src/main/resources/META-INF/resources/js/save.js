@@ -84,6 +84,16 @@ function initSearchToggler() {
   });
 }
 
+function hideBrokenInstitutionObjectThumbnails() {
+  document.querySelectorAll(".save-institution-objects__thumbnail img").forEach(img => {
+    if (img.complete && img.getAttribute("src") && img.naturalWidth === 0) {
+      img.remove();
+      return;
+    }
+    img.addEventListener("error", () => img.remove(), { once: true });
+  });
+}
+
 function init() {
   const genresToRemove = ["series", "journal"];
   setupGenreObserver(genresToRemove);
@@ -92,6 +102,7 @@ function init() {
   setupImagePager();
   removeGenreOptions(genresToRemove);
   initSearchToggler();
+  hideBrokenInstitutionObjectThumbnails();
 }
 
 document.addEventListener("DOMContentLoaded", init);
