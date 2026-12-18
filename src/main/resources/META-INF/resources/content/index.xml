@@ -29,7 +29,7 @@
                 <input
                   id="project-searchInput"
                   name="condQuery"
-                  placeholder="Suche in allen Dokumenten"
+                  placeholder="Suche in allen Objekten"
                   class="form-control search-query"
                   type="text" />
                 <button type="submit" class="btn text-white">
@@ -57,7 +57,7 @@
             </div>
             <div class="col project-infobox__text">
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                Kulturerbe Niedersachsen steht für ein gemeinsames Internetangebot von Bibliotheken, Archiven und Museen des Landes Niedersachsen. Das Portal bietet der interessierten Öffentlichkeit einen direkten Zugang in multimedialer Form zu ausgewählten digital erfassten Kulturgütern des Landes. Dort ist im Projekt SAVe ein virtuelles Schaudepot entstanden.
               </p>
             </div>
           </div>
