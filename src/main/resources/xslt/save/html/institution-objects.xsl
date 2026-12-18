@@ -57,18 +57,21 @@
 
     <div class="save-institution-objects__item">
       <a class="save-institution-objects__thumbnail" href="{$href}" tabindex="-1" aria-hidden="true">
-        <xsl:if test="xs:integer((int[@name = 'derCount'], 0)[1]) &gt; 0">
-          <xsl:variable name="thumbnail-src" select="concat($WebApplicationBaseURL, 'api/iiif/image/v2/thumbnail/', $id,
-            '/full/', mcrproperty:get('MIR.Thumbnail.IIIF.Resolution'), '/0/default.jpg')" />
-          <xsl:choose>
-            <xsl:when test="mcracl:is-current-user-guest-user()">
-              <img alt="" loading="lazy" src="{$thumbnail-src}" />
-            </xsl:when>
-            <xsl:otherwise>
-              <img alt="" data-iiif-jwt="{$thumbnail-src}" />
-            </xsl:otherwise>
-          </xsl:choose>
-        </xsl:if>
+        <xsl:variable name="placeholder-src"
+          select="concat($WebApplicationBaseURL, 'images/icons/icon_common_disabled.png')" />
+        <xsl:variable name="thumbnail-src" select="concat($WebApplicationBaseURL, 'api/iiif/image/v2/thumbnail/', $id,
+          '/full/', mcrproperty:get('MIR.Thumbnail.IIIF.Resolution'), '/0/default.jpg')" />
+        <xsl:choose>
+          <xsl:when test="xs:integer((int[@name = 'derCount'], 0)[1]) = 0">
+            <img alt="" src="{$placeholder-src}" />
+          </xsl:when>
+          <xsl:when test="mcracl:is-current-user-guest-user()">
+            <img alt="" loading="lazy" src="{$thumbnail-src}" data-placeholder="{$placeholder-src}" />
+          </xsl:when>
+          <xsl:otherwise>
+            <img alt="" src="{$placeholder-src}" data-iiif-jwt="{$thumbnail-src}" />
+          </xsl:otherwise>
+        </xsl:choose>
       </a>
       <div class="save-institution-objects__body">
         <div class="mir-badge-container">
